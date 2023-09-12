@@ -1,0 +1,6 @@
+# Jetbrains config
+.idea
+# Vite press cache
+.vitepress/cache
+# Node modules
+node_modules
