@@ -4,3 +4,5 @@
 .vitepress/cache
 # Node modules
 node_modules
+# Build directory
+.vitepress/dist
