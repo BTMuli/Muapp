@@ -3,12 +3,12 @@
 layout: home
 
 hero:
-  name: "Tauri.Genshin"
-  text: "A Genshin tool build with Tauri"
+  name: "Teyvat Guide"
+  text: "Your Genshin Impact Guide"
   tagline: https://github.com/BTMuli/Tauri.Genshin
   image:
     src: /icon.png
-    alt: Tauri.Genshin
+    alt: Teyvat Guide
   actions:
     - theme: brand
       text: Privacy Policy
