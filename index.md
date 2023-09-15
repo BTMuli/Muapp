@@ -5,7 +5,7 @@ layout: home
 hero:
   name: "Teyvat Guide"
   text: "Your Genshin Impact Guide"
-  tagline: https://github.com/BTMuli/Tauri.Genshin
+#  tagline: 
   image:
     src: /icon.png
     alt: Teyvat Guide
@@ -13,13 +13,17 @@ hero:
     - theme: brand
       text: Privacy Policy
       link: /docs/privacy
+    - theme: brand
+      text: CHANGELOG
+      link: /docs/Changelogs
 #
-#features:
-#  - title: Feature A
-#    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-#  - title: Feature B
-#    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-#  - title: Feature C
-#    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+features:
+  - title: 扫码登录
+    details: 用米游社(>=2.57.1) 扫码登录即可获取游戏数据，无需输入 Cookie
+  - title: 快速分享
+    details: 支持分享帖子、公告、游戏数据等
+  - title: 已上架微软商店
+    details: 仅支持 Windows 平台，可在微软商店下载
+    link: https://apps.microsoft.com/store/detail/teyvat-guide/9NLBNNNBNSJN?hl=zh-cn
 ---
 
