@@ -7,7 +7,7 @@ Update: 2023-09-15
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2023-09-15 18:39:03`
 >
-> 更新于 `2023-09-15 19:46:31`
+> 更新于 `2023-09-15 23:54:59`
 
 # CHANGELOG
 
@@ -16,7 +16,7 @@ Update: 2023-09-15
 你可以在微软商店下载最新版本的应用。
 
 <a href="https://apps.microsoft.com/store/detail/9NLBNNNBNSJN?launch=true&cid=BTMuli&mode=mini">
-	<img src="https://get.microsoft.com/images/zh-cn%20dark.svg" alt="download"/>
+	<img src="/public/ms-cn-dark.svg" alt="download"/>
 </a>
 
 ## [0.3.1](https://github.com/BTMuli/TeyvatGuide/releases/v0.3.1) (2023-09-15)
@@ -24,7 +24,7 @@ Update: 2023-09-15
 ### Feat
 
 + 正式上架微软商店 <a href="https://apps.microsoft.com/store/detail/9NLBNNNBNSJN?launch=true&cid=BTMuli&mode=mini">
-  <img src="https://get.microsoft.com/images/zh-cn%20dark.svg" alt="download"/>
+  <img src="/public/ms-cn-dark.svg" alt="download"/>
   </a>
 + 首页：检测到版本更新时，会弹出更新页面
 
