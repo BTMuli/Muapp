@@ -15,6 +15,7 @@ export default defineConfig({
     logo: "./public/icon.png",
     nav: [
       { text: 'Home', link: '/' },
+      { text: 'Change Log', link: '/docs/Changelogs' },
       { text: 'Privacy', link: '/docs/privacy' },
     ],
 
