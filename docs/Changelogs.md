@@ -2,12 +2,12 @@
 Author: 目棃
 Description: CHANGELOG
 Date: 2023-09-15
-Update: 2023-09-15
+Update: 2023-09-27
 ---
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2023-09-15 18:39:03`
 >
-> 更新于 `2023-09-15 23:54:59`
+> 更新于 `2023-09-27 08:47:31`
 
 # CHANGELOG
 
@@ -18,6 +18,25 @@ Update: 2023-09-15
 <a href="https://apps.microsoft.com/store/detail/9NLBNNNBNSJN?launch=true&cid=BTMuli&mode=mini">
 	<img src="/public/ms-cn-dark.svg" alt="download"/>
 </a>
+
+## [0.3.2](https://github.com/BTMuli/TeyvatGuide/releases/v0.3.2) (2023-9-27)
+
+### Feat
+
+- 成就：支持 [`YaeAchievement`](https://github.com/HolographicHat/YaeAchievement) 直接导入 [`#42`](https://github.com/BTMuli/TeyvatGuide/issues/42)
+- 资源：更新至 4.1 版本 [`#41`](https://github.com/BTMuli/TeyvatGuide/issues/41)
+- 应用：退出主窗口自动关闭所有子窗口
+- 应用：完成单例模式，防止多次打开应用
+
+### Fix
+
+- 解析：修复表情解析概率报错
+- 路由：路由跳转优化
+
+### Change
+
+- UI: 配色变更
+- 分享：改为直接复制到剪贴板
 
 ## [0.3.1](https://github.com/BTMuli/TeyvatGuide/releases/v0.3.1) (2023-09-15)
 
@@ -38,7 +57,6 @@ Update: 2023-09-15
 
 + 应用：关闭 Tauri 自带的自动更新功能，依赖微软商店的更新机制
 + 应用：更改应用名称，`Tauri.Genshin` -> `Teyvat Guide`
-
 
 ## [0.3.0](https://github.com/BTMuli/Tauri.Genshin/releases/v0.3.0) (2023-09-08)
 

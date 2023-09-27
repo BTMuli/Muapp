@@ -25,5 +25,8 @@ features:
   - title: 已上架微软商店
     details: 仅支持 Windows 平台，可在微软商店下载
     link: https://apps.microsoft.com/store/detail/teyvat-guide/9NLBNNNBNSJN?hl=zh-cn
+  - title: 外部导入
+    details: 支持 YaeAchievement 导入成就数据
+    link: https://github.com/HolographicHat/YaeAchievement
 ---
 
