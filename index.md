@@ -28,5 +28,9 @@ features:
   - title: 外部导入
     details: 支持 YaeAchievement 导入成就数据
     link: https://github.com/HolographicHat/YaeAchievement
+  - title: 多平台
+    details: 支持 Windows 和 MacOS 平台
+  - title: 内嵌米游社
+    details: 支持签到、战绩查看、酒馆水帖、留影叙佳期等功能
 ---
 
