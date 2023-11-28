@@ -2,12 +2,12 @@
 Author: 目棃
 Description: CHANGELOG
 Date: 2023-09-15
-Update: 2023-11-25
+Update: 2023-11-28
 ---
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2023-09-15 18:39:03`
 >
-> 更新于 `2023-11-25 21:35:22`
+> 更新于 `2023-11-28 15:23:18`
 
 # CHANGELOG
 
@@ -23,7 +23,7 @@ Update: 2023-11-25
 
 [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/BTMuli/TeyvatGuide?include_prereleases&style=for-the-badge)](https://github.com/BTMuli/TeyvatGuide/releases/latest)
 
-## [0.3.6](https://github.com/BTMuli/TeyvatGuide/releases/v0.3.6) (2023-11-25)
+## [0.3.6](https://github.com/BTMuli/TeyvatGuide/releases/v0.3.6) (2023-11-28)
 
 ### Feat
 
@@ -42,6 +42,7 @@ Update: 2023-11-25
 - 应用：在生成分享图时忽略某些元素
 - 应用：完善数据库检测机制 [`#62`](https://github.com/BTMuli/TeyvatGuide/issues/62)
 - JSBridge：应用启动时关闭隐藏的子窗口
+- 应用：完善登录态检测机制
 
 ### Change
 
