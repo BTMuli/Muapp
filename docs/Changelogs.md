@@ -245,7 +245,7 @@ Update: 2024-01-02
 ### Feat
 
 + 正式上架微软商店 <a href="https://apps.microsoft.com/store/detail/9NLBNNNBNSJN?launch=true&cid=BTMuli&mode=mini">
-  <img src="/public/ms-cn-dark.svg" alt="download"/>
+  <img src="https://get.microsoft.com/images/zh-cn%20dark.svg" alt="download"/>
   </a>
 + 首页：检测到版本更新时，会弹出更新页面
 
