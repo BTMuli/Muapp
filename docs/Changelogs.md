@@ -2,12 +2,12 @@
 Author: 目棃
 Description: CHANGELOG
 Date: 2023-09-15
-Update: 2024-01-15
+Update: 2024-01-19
 ---
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2023-09-15 18:39:03`
 >
-> 更新于 `2024-01-15 17:43:00`
+> 更新于 `2024-01-19 10:30:26`
 
 # CHANGELOG
 
@@ -24,6 +24,27 @@ Update: 2024-01-15
 如有使用上的问题或者建议，可以加入[反馈群](https://h5.qun.qq.com/s/3cgX0hJ4GA)进行反馈。
 
 [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/BTMuli/TeyvatGuide?include_prereleases&style=for-the-badge)](https://github.com/BTMuli/TeyvatGuide/releases/latest)
+
+## [0.4.1](https://github.com/BTMuli/TeyvatGuide/releases/v0.4.1) (2024-01-19)
+
+### Feat
+
+- 组件：首页素材日历添加 wiki 页面跳转
+- 应用：完善 fp 获取，添加强制更新入口
+- 图鉴：名片图鉴搜索支持搜索来源
+- 应用：支持修改数据目录 [`#78`](https://github.com/BTMuli/TeyvatGuide/issues/78)
+
+### Fix
+
+- 应用：修复首页启动卡数据加载 [`#79`](https://github.com/BTMuli/TeyvatGuide/issues/79)
+- 应用：修复 macOS 启动崩溃 [`#82`](https://github.com/BTMuli/TeyvatGuide/issues/82)
+- 图鉴：完善切换时的底部 hint
+
+### Change
+
+- 图鉴：卡牌图鉴样式重构
+- 组件：统一底部弹窗样式
+- 应用：调整部分点击跳转逻辑
 
 ## [0.4.0](https://github.com/BTMuli/TeyvatGuide/releases/v0.4.0) (2024-01-15)
 
