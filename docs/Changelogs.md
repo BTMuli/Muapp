@@ -7,7 +7,7 @@ Update: 2024-02-09
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2023-09-15 18:39:03`
 >
-> 更新于 `2024-02-09 20:25:51`
+> 更新于 `2024-02-09 20:29:36`
 
 # CHANGELOG
 
@@ -38,7 +38,7 @@ Update: 2024-02-09
 - 应用：完善 UID 与服务器的对应关系 [`#81`](https://github.com/BTMuli/TeyvatGuide/issues/81)
 - 应用：修正扫码登录，增加网页登录 [`#89`](https://github.com/BTMuli/TeyvatGuide/issues/89)
 - 祈愿：修复 `authkey` 获取失败后无限加载的问题
-- 图鉴：修复部分文本错误
+- 图鉴：修复部分文本错误，增加遗漏数据
 - 应用：修复外部唤起失效，**不保证*应用商店版本*的唤起可用性**
 - 日志：修复过时日志检测逻辑错误
 
