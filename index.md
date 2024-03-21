@@ -5,7 +5,7 @@ layout: home
 hero:
   name: "Teyvat Guide"
   text: "Your Genshin Impact Guide"
-#  tagline: 
+  #  tagline:
   image:
     src: /icon.png
     alt: Teyvat Guide
@@ -33,4 +33,3 @@ features:
   - title: 内嵌米游社
     details: 支持签到、战绩查看、酒馆水帖、留影叙佳期等功能
 ---
-
