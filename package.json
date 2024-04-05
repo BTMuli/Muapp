@@ -7,6 +7,6 @@
   },
   "devDependencies": {
     "prettier": "^3.2.5",
-    "vitepress": "1.0.0"
+    "vitepress": "1.0.2"
   }
 }
