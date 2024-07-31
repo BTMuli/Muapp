@@ -18,8 +18,8 @@ hero:
       link: /docs/Changelogs
 #
 features:
-  - title: 扫码登录
-    details: 用米游社(>=2.57.1) 扫码登录即可获取游戏数据，无需输入 Cookie
+  - title: 短信验证码登录
+    details: 支持使用短信验证码登录米游社
   - title: 快速分享
     details: 支持分享帖子、公告、游戏数据等
   - title: 已上架微软商店
@@ -31,5 +31,5 @@ features:
   - title: 多平台
     details: 支持 Windows 和 MacOS 平台
   - title: 内嵌米游社
-    details: 支持签到、战绩查看、酒馆水帖、留影叙佳期等功能
+    details: 支持签到、网页活动、帖子评论查看等功能
 ---
