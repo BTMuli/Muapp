@@ -6,17 +6,16 @@ export default defineConfig({
   description: "The apps zone of BTMuli",
   lang: "zh-CN",
   head: [
-    ["link", { rel: "icon", href: "/icon.png" }],
+    ["link", { rel: "icon", href: "/logo.png" }],
     ["meta", { name: "author", content: "BTMuli" }],
     ["meta", { name: "keywords", content: "BTMuli, MuApp, Apps, BTMuli Apps" }],
   ],
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
-    logo: "/icon.png",
+    logo: "/logo.png",
     nav: [
-      { text: "Home", link: "/" },
-      { text: "Change Log", link: "/docs/Changelogs" },
-      { text: "Privacy", link: "/docs/privacy" },
+      { text: "TeyvatGuide", link: "/docs/TeyvatGuide/index" },
+      { text: "ShufflePlay", link: "/docs/ShufflePlay/index" },
     ],
 
     // sidebar: [

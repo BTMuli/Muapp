@@ -1,0 +1,29 @@
+---
+# https://vitepress.dev/reference/default-theme-home-page
+layout: home
+
+hero:
+  name: "ShufflePlay"
+  text: "One more ZZZ tools."
+  #  tagline:
+  image:
+    src: /icon.png
+    alt: Teyvat Guide
+  actions:
+    - theme: brand
+      text: Privacy Policy
+      link: /docs/ShufflePlay/privacy
+    - theme: brand
+      text: CHANGELOG
+      link: /docs/ShufflePlay/changelog
+#
+features:
+  - title: 多账号管理
+    details: 支持不同账号、同账号不同游戏数据的管理
+  - title: UIGF v4
+    details: 支持 UIGF v4.0 祈愿标准
+    link: https://uigf.org/zh/standards/uigf.html
+  - title: 已上架微软商店
+    details: 可在微软商店下载
+    link: https://apps.microsoft.com/store/detail/teyvat-guide/9NLBNNNBNSJN?hl=zh-cn
+---
