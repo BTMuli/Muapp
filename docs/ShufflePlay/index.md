@@ -7,8 +7,8 @@ hero:
   text: "One more ZZZ tools."
   #  tagline:
   image:
-    src: /icon.png
-    alt: Teyvat Guide
+    src: /ShufflePlay.png
+    alt: ShufflePlay
   actions:
     - theme: brand
       text: Privacy Policy
