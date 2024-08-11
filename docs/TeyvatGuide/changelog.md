@@ -2,12 +2,12 @@
 Author: 目棃
 Description: TeyvatGuide更新日志
 Date: 2023-09-15
-Update: 2024-08-06
+Update: 2024-08-11
 ---
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2023-09-15 18:39:03`
 >
-> 更新于 `2024-08-06 12:10:33`
+> 更新于 `2024-08-11 15:48:24`
 
 # CHANGELOG
 
@@ -24,6 +24,15 @@ Update: 2024-08-06
 如有使用上的问题或者建议，可以加入[反馈群](https://h5.qun.qq.com/s/3cgX0hJ4GA)进行反馈。
 
 [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/BTMuli/TeyvatGuide?include_prereleases&style=for-the-badge)](https://github.com/BTMuli/TeyvatGuide/releases/latest)
+
+## [0.5.2](https://github.com/BTMuli/TeyvatGuide/releases/v0.5.2) (2024-08-11)
+
+- 🐛 修复日志目录异常
+- ♻️ 重构窗体/缩放调整逻辑
+- 🐛 修复公告时间获取异常&内容渲染异常
+- 🔥 移除扫码登录模块
+  👽️ 调整更新日志链接
+- 🍱 更新4.8下半数据
 
 ## [0.5.1](https://github.com/BTMuli/TeyvatGuide/releases/v0.5.1) (2024-07-30)
 
