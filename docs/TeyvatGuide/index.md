@@ -32,4 +32,6 @@ features:
     details: 支持 Windows 和 MacOS 平台
   - title: 内嵌米游社
     details: 支持签到、网页活动、帖子评论查看等功能
+  - title: 帖子收藏、回复查看
+    details: 支持收藏帖子，查看帖子回复&子回复并分享
 ---
