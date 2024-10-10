@@ -20,6 +20,8 @@ hero:
 features:
   - title: 多账号管理
     details: 支持不同账号、同账号不同游戏数据的管理
+  - title: ✨ 绝区零，启动！
+    details: 支持官服直接启动绝区零
   - title: UIGF v4
     details: 支持 UIGF v4.0 祈愿标准
     link: https://uigf.org/zh/standards/uigf.html
