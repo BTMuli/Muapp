@@ -15,7 +15,7 @@ hero:
       link: /docs/TeyvatGuide/privacy
     - theme: brand
       text: CHANGELOG
-      link: /docs/TeyvatGuide/changelog
+      link: /docs/TeyvatGuide/Changelogs
 #
 features:
   - title: 短信验证码登录
