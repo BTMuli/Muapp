@@ -16,6 +16,7 @@ export default defineConfig({
     nav: [
       { text: "TeyvatGuide", link: "/docs/TeyvatGuide/index" },
       { text: "ShufflePlay", link: "/docs/ShufflePlay/index" },
+      { text: "BangumiToday", link: "/docs/BangumiToday/index" },
     ],
 
     // sidebar: [
