@@ -16,4 +16,7 @@ hero:
     - theme: brand
       text: ShufflePlay
       link: /docs/ShufflePlay/index
+    - theme: brand
+      text: BangumiToday
+      link: /docs/BangumiToday/index
 ---

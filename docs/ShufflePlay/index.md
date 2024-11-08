@@ -15,7 +15,7 @@ hero:
       link: /docs/ShufflePlay/privacy
     - theme: brand
       text: CHANGELOG
-      link: /docs/ShufflePlay/changelog
+      link: /docs/ShufflePlay/changelogs
 #
 features:
   - title: 多账号管理
