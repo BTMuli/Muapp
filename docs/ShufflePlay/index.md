@@ -28,4 +28,8 @@ features:
   - title: 已上架微软商店
     details: 可在微软商店下载
     link: https://apps.microsoft.com/store/detail/teyvat-guide/9NLBNNNBNSJN?hl=zh-cn
+  - title: 多平台支持
+    details: 支持windows&macOS，且不同平台UI不同
+  - title: 支持签到
+    details: 基础 JSBridge 支持
 ---

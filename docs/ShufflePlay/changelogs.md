@@ -2,12 +2,12 @@
 Author: 目棃
 Description: ShufflePlay更新日志
 Date: 2024-08-06
-Update: 2024-10-10
+Update: 2024-11-15
 ---
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2024-08-06 12:08:56`
 >
-> 更新于 `2024-10-10 15:33:57`
+> 更新于 `2024-11-15 14:10:11`
 
 # CHANGELOG
 
@@ -18,6 +18,21 @@ Update: 2024-10-10
 <a href="https://apps.microsoft.com/detail/9n6vc24jx0jq?mode=direct">
 	<img alt="store" src="https://get.microsoft.com/images/zh-cn%20dark.svg" width="200"/>
 </a>
+
+## [v0.3.0](https://github.com/BTMuli/ShufflePlay/releases/tag/v0.3.0) (2024-11-15)
+
+- ✨ 支持签到，windows端采用webview2Runtime，mac端采用内置webview
+- ✨ `win`:对公告内链接进行处理，支持的条件下采用webview2打开
+- ✨ `mac`:采用`macos_ui`进行全新界面设计
+- 💄 修复公告卡片标题渲染`<br>`
+- 💄 `win`:调整页面UI
+- 🐛 修复添加用户异常，新增用户与当前用户相同时更新当前用户信息
+- 🐛 `mac`:修复调频记录导入导出异常
+
+## [v0.2.1](https://github.com/BTMuli/ShufflePlay/releases/tag/v0.2.1) (2024-11-09)
+
+- ✨ 支持MacOS [`#1`](https://github.com/BTMuli/ShufflePlay/issues/1)
+- 🐛 修复祈愿数据库初始化读取异常
 
 ## [v0.2.0](https://github.com/BTMuli/ShufflePlay/releases/tag/v0.2.0) (2024-10-10)
 
