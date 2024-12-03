@@ -2,12 +2,12 @@
 Author: 目棃
 Description: TeyvatGuide更新日志
 Date: 2023-09-15
-Update: 2024-11-19
+Update: 2024-12-03
 ---
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2023-09-15 18:39:03`
 >
-> 更新于 `2024-11-19 17:09:12`
+> 更新于 `2024-12-03 20:24:53`
 
 # CHANGELOG
 
@@ -25,6 +25,15 @@ Update: 2024-11-19
 
 [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/BTMuli/TeyvatGuide?include_prereleases&style=for-the-badge)](https://github.com/BTMuli/TeyvatGuide/releases/latest)
 
+## [0.6.4](https://github.com/BTMuli/TeyvatGuide/releases/v0.6.4) (2024-12-03)
+
+- 🐛 修复子回复渲染异常
+- ✏️ 祈愿记录将验证非空ID
+- 🐛 修复战绩分享图渲染异常
+- 🐛 修复`dialog`组件`input`默认值无效
+- 🎨 调整帖子查找overlay逻辑
+- ✨ 分享图生成阈值自定义
+- 👽️ 全量刷新时清理旧数据，修复由于米哈游数据异常导致的重复数据
 
 ## [0.6.3](https://github.com/BTMuli/TeyvatGuide/releases/v0.6.3) (2024-11-19)
 
