@@ -2,12 +2,12 @@
 Author: 目棃
 Description: ShufflePlay更新日志
 Date: 2024-08-06
-Update: 2024-11-15
+Update: 2024-12-09
 ---
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2024-08-06 12:08:56`
 >
-> 更新于 `2024-11-15 14:10:11`
+> 更新于 `2024-12-09 11:11:17`
 
 # CHANGELOG
 
@@ -18,6 +18,11 @@ Update: 2024-11-15
 <a href="https://apps.microsoft.com/detail/9n6vc24jx0jq?mode=direct">
 	<img alt="store" src="https://get.microsoft.com/images/zh-cn%20dark.svg" width="200"/>
 </a>
+
+## [v0.3.1](https://github.com/BTMuli/ShufflePlay/releases/tag/v0.3.1) (2024-12-09)
+
+- 💄 `mac`:左侧栏添加`topOffset`
+- 🐛 修复祈愿页面切换UID异常
 
 ## [v0.3.0](https://github.com/BTMuli/ShufflePlay/releases/tag/v0.3.0) (2024-11-15)
 
