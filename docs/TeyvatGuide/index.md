@@ -18,8 +18,8 @@ hero:
       link: /docs/TeyvatGuide/changelogs
 #
 features:
-  - title: 短信验证码登录
-    details: 支持使用短信验证码登录米游社
+  - title: 多渠道登录
+    details: 支持使用短信验证码/扫码/Cookie登录米游社
   - title: 快速分享
     details: 支持分享帖子、公告、游戏数据等
   - title: 已上架微软商店
