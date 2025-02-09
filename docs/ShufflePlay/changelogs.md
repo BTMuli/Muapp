@@ -2,12 +2,12 @@
 Author: 目棃
 Description: ShufflePlay更新日志
 Date: 2024-08-06
-Update: 2024-12-09
+Update: 2025-02-09
 ---
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2024-08-06 12:08:56`
 >
-> 更新于 `2024-12-09 11:11:17`
+> 更新于 `2025-02-09 19:34:07`
 
 # CHANGELOG
 
@@ -18,6 +18,11 @@ Update: 2024-12-09
 <a href="https://apps.microsoft.com/detail/9n6vc24jx0jq?mode=direct">
 	<img alt="store" src="https://get.microsoft.com/images/zh-cn%20dark.svg" width="200"/>
 </a>
+
+## [v0.4.0](https://github.com/BTMuli/ShufflePlay/releases/tag/v0.4.0) (2025-02-09)
+
+- ✨ 支持扫码登录
+- 💄 mac:调整右边栏UI
 
 ## [v0.3.1](https://github.com/BTMuli/ShufflePlay/releases/tag/v0.3.1) (2024-12-09)
 
