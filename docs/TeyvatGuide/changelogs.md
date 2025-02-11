@@ -2,12 +2,12 @@
 Author: 目棃
 Description: TeyvatGuide更新日志
 Date: 2023-09-15
-Update: 2025-01-22
+Update: 2025-02-11
 ---
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2023-09-15 18:39:03`
 >
-> 更新于 `2025-01-22 11:01:48`
+> 更新于 `2025-02-11 10:59:31`
 
 # CHANGELOG
 
@@ -22,6 +22,17 @@ Update: 2025-01-22
 如有使用上的问题或者建议，可以加入[反馈群](https://h5.qun.qq.com/s/3cgX0hJ4GA)进行反馈。
 
 [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/BTMuli/TeyvatGuide?include_prereleases&style=for-the-badge)](https://github.com/BTMuli/TeyvatGuide/releases/latest)
+
+## [0.6.9](https://github.com/BTMuli/TeyvatGuide/releases/v0.6.9) (2025-02-11)
+
+- 🍱 更新5.4资源 [`#141`](https://github.com/BTMuli/TeyvatGuide/issues/141)
+- 🐛 修复米游社子窗口路径解析异常
+- 🐛 修复特定条件下真境剧诗角色元素图标渲染异常
+- 🐛 修复名片图鉴浮窗渲染异常
+- 🚸 调整兑换码入口显示判断逻辑
+- 🚸 成就导入不允许点击外部取消，调整刷新逻辑
+- 🚸 下载封面图时显示封面链接
+- 💄 调整部分UI
 
 ## [0.6.8](https://github.com/BTMuli/TeyvatGuide/releases/v0.6.8) (2025-01-22)
 
