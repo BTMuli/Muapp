@@ -2,12 +2,12 @@
 Author: 目棃
 Description: ShufflePlay更新日志
 Date: 2024-08-06
-Update: 2025-02-09
+Update: 2025-02-25
 ---
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2024-08-06 12:08:56`
 >
-> 更新于 `2025-02-09 19:34:07`
+> 更新于 `2025-02-25 17:00:02`
 
 # CHANGELOG
 
@@ -18,6 +18,12 @@ Update: 2025-02-09
 <a href="https://apps.microsoft.com/detail/9n6vc24jx0jq?mode=direct">
 	<img alt="store" src="https://get.microsoft.com/images/zh-cn%20dark.svg" width="200"/>
 </a>
+
+## [v0.4.1](https://github.com/BTMuli/ShufflePlay/releases/tag/v0.4.1) (2025-02-25)
+
+- 🐛 修复祈愿记录获取缺失
+- 🚸 导入祈愿记录时补充遗漏字段
+- 🥅 导入祈愿记录时捕获可能的异常
 
 ## [v0.4.0](https://github.com/BTMuli/ShufflePlay/releases/tag/v0.4.0) (2025-02-09)
 
