@@ -28,14 +28,14 @@ features:
   - title: 外部导入
     details: 支持 YaeAchievement 导入成就数据
     link: https://github.com/HolographicHat/YaeAchievement
-  - title: 多平台
-    details: 支持 Windows 和 MacOS 平台
+  - title: 多平台，多账户
+    details: 支持 Windows 和 MacOS 平台，支持登录多个账户并切换获取游戏数据
   - title: 内嵌米游社
     details: 支持签到、网页活动、帖子评论查看等功能
   - title: 帖子收藏、回复查看
     details: 支持收藏帖子，查看帖子回复&子回复并分享
-  - title: 多账户支持
-    details: 支持登录多个账户并切换获取游戏数据
   - title: ✨ 原神，启动！
     details: 支持官服直接启动原神
+  - title: 实用脚本
+    details: 支持一键完成米游币每日任务
 ---
