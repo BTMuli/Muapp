@@ -7,7 +7,7 @@ Update: 2025-02-28
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2023-09-15 18:39:03`
 >
-> 更新于 `2025-02-28 10:09:13`
+> 更新于 `2025-02-28 10:55:51`
 
 # CHANGELOG
 
@@ -143,7 +143,7 @@ Update: 2025-02-28
 - ♻️ `snackbar`、`confirm`、`loading`组件重构
 - ♻️ 请求模块重构
 
-## [0.6.2](https://github.com/BTMuli/TeyvatGuide/releases/v0.6.2)
+## [0.6.2](https://github.com/BTMuli/TeyvatGuide/releases/v0.6.2) (2024-10-31)
 
 - 🐛 修复用户登录状态异常 [`#132`](https://github.com/BTMuli/TeyvatGudie/issues/132)
 - 💄 帖子子回复取消保持，点击其他隐藏
