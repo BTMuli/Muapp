@@ -2,12 +2,12 @@
 Author: 目棃
 Description: TeyvatGuide更新日志
 Date: 2023-09-15
-Update: 2025-03-27
+Update: 2025-04-12
 ---
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2023-09-15 18:39:03`
 >
-> 更新于 `2025-03-27 20:48:51`
+> 更新于 `2025-04-12 11:11:29`
 
 # CHANGELOG
 
@@ -22,6 +22,22 @@ Update: 2025-03-27
 如有使用上的问题或者建议，可以加入[反馈群](https://h5.qun.qq.com/s/3cgX0hJ4GA)进行反馈。
 
 [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/BTMuli/TeyvatGuide?include_prereleases&style=for-the-badge)](https://github.com/BTMuli/TeyvatGuide/releases/latest)
+
+## [0.7.3](https://github.com/BTMuli/TeyvatGuide/releases/v0.7.3) (2025-04-11)
+
+- 🍱 更新下半卡池信息
+- 💄 兑换码浮窗样式迭代
+- 💄 帖子卡片添加图片数数据
+- 💄 优化成就信息展示和样式
+- 💄 帖子图片浮窗背景色同步
+- 💄 调整通用backupText组件样式
+- 💄 调整回复浮窗样式
+- 💄 角色详情调整满好感区分
+- 💄 优化角色武器Wiki样式
+- 🚸 重构素材日历日期切换逻辑
+- 🚸 优化图片下载路径&提示
+- 🚸 支持其他分区兑换码获取
+- 🚸 收藏页select-mode下阻止所有点击
 
 ## [0.7.2](https://github.com/BTMuli/TeyvatGuide/releases/v0.7.2) (2025-03-27)
 
