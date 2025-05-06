@@ -2,12 +2,12 @@
 Author: 目棃
 Description: TeyvatGuide更新日志
 Date: 2023-09-15
-Update: 2025-04-12
+Update: 2025-05-06
 ---
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2023-09-15 18:39:03`
 >
-> 更新于 `2025-04-12 11:11:29`
+> 更新于 `2025-05-06 14:11:54`
 
 # CHANGELOG
 
@@ -22,6 +22,16 @@ Update: 2025-04-12
 如有使用上的问题或者建议，可以加入[反馈群](https://h5.qun.qq.com/s/3cgX0hJ4GA)进行反馈。
 
 [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/BTMuli/TeyvatGuide?include_prereleases&style=for-the-badge)](https://github.com/BTMuli/TeyvatGuide/releases/latest)
+
+## [0.7.4](https://github.com/BTMuli/TeyvatGuide/releases/v0.7.4) (2025-05-06)
+
+- 🍱 更新5.6资源
+- 🐛 修正首页卡池组件封面判断逻辑
+- 🐛 修正主窗口尺寸计算
+- 🐛 修正用户收藏帖子获取API链接
+- 🐛 修复帖子列表刷新时的请求状态异常
+- 🚸 调整咨讯页浮窗显示逻辑
+- 🚸 移除正式环境下公告页标题点击产生的JSON子窗口
 
 ## [0.7.3](https://github.com/BTMuli/TeyvatGuide/releases/v0.7.3) (2025-04-11)
 
