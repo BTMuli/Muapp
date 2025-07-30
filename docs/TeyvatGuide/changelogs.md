@@ -2,12 +2,12 @@
 Author: 目棃
 Description: TeyvatGuide更新日志
 Date: 2023-09-15
-Update: 2025-07-07
+Update: 2025-07-30
 ---
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2023-09-15 18:39:03`
 >
-> 更新于 `2025-07-07 12:48:47`
+> 更新于 `2025-07-30 10:33:14`
 
 # CHANGELOG
 
@@ -22,6 +22,16 @@ Update: 2025-07-07
 如有使用上的问题或者建议，可以加入[反馈群](https://h5.qun.qq.com/s/3cgX0hJ4GA)进行反馈。
 
 [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/BTMuli/TeyvatGuide?include_prereleases&style=for-the-badge)](https://github.com/BTMuli/TeyvatGuide/releases/latest)
+
+## [v0.7.9](https://github.com/BTMuli/TeyvatGuide/releases/v0.7.9) (2025-07-30)
+
+- 🍱 更新5.8版本资源
+- ✨ 支持动态头像
+- 🐛 修复深色模式下扫码辨别异常
+- ♻️ 调整窗口大小&放缩计算逻辑
+- ♻️ 调整窗口初始化居中逻辑
+- 🚸 帖子列表不携带ck
+- 💄 调整部分名片换行处理
 
 ## [v0.7.8](https://github.com/BTMuli/TeyvatGuide/releases/v0.7.8) (2025-07-07)
 
