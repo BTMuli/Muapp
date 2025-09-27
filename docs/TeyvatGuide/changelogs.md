@@ -2,12 +2,12 @@
 Author: 目棃
 Description: TeyvatGuide更新日志
 Date: 2023-09-15
-Update: 2025-09-11
+Update: 2025-09-27
 ---
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2023-09-15 18:39:03`
 >
-> 更新于 `2025-09-11 13:40:54`
+> 更新于 `2025-09-27 10:25:27`
 
 # CHANGELOG
 
@@ -22,6 +22,22 @@ Update: 2025-09-11
 如有使用上的问题或者建议，可以加入[反馈群](https://h5.qun.qq.com/s/3cgX0hJ4GA)进行反馈。
 
 [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/BTMuli/TeyvatGuide?include_prereleases&style=for-the-badge)](https://github.com/BTMuli/TeyvatGuide/releases/latest)
+
+## [0.8.2](https://github.com/BTMuli/TeyvatGuide/releases/v0.8.2) (2025-09-27)
+
+- 🍱 更新元数据
+- 🐛 修复特定情况下切换角色浮窗异常
+- ✨ 动态处理游戏卡片组件
+- 👽️ 适配新版块
+- 💄 首页卡池组件改成轮播
+- 💄 调整帖子卡片样式
+- 💄 调整公告卡片样式
+- 💄 调整帖子详情页面样式
+- 💄 优化滚动截屏处理，调整抽奖浮窗UI
+- 💄 调整成就项浮窗样式
+- 🚸 隐藏危战刷新后的loading关闭
+- 🚸 处理话题desc溢出
+- 🚸 搜索成就时隐藏已有浮窗
 
 ## [0.8.1](https://github.com/BTMuli/TeyvatGuide/releases/v0.8.1) (2025-09-11)
 
