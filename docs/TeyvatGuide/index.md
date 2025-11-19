@@ -16,6 +16,9 @@ hero:
     - theme: brand
       text: CHANGELOG
       link: /docs/TeyvatGuide/changelogs
+    - theme: brand
+      text: 从胡桃导入
+      link: /docs/TeyvatGuide/import-hutao-db
 #
 features:
   - title: 多渠道登录
