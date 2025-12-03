@@ -23,6 +23,12 @@ Update: 2025-12-03
 
 [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/BTMuli/TeyvatGuide?include_prereleases&style=for-the-badge)](https://github.com/BTMuli/TeyvatGuide/releases/latest)
 
+
+## [0.8.8](https://github.com/BTMuli/TeyvatGuide/releases/v0.8.8) (2025-12-03)
+
+- 🐛 修复成就数据读取异常
+- 🐛 重构管理员权限重启逻辑
+
 ## [0.8.7](https://github.com/BTMuli/TeyvatGuide/releases/v0.8.7) (2025-12-03)
 
 - 🍱 更新 6.2 版本资源
