@@ -23,6 +23,16 @@ Update: 2025-12-20
 
 [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/BTMuli/TeyvatGuide?include_prereleases&style=for-the-badge)](https://github.com/BTMuli/TeyvatGuide/releases/latest)
 
+旧版本更新日志
+
+- [0.7.x](./legacy/CHANGELOG-v0.7.x.md)
+- [0.6.x](./legacy/CHANGELOG-v0.6.x.md)
+- [0.5.x](./legacy/CHANGELOG-v0.5.x.md)
+- [0.4.x](./legacy/CHANGELOG-v0.4.x.md)
+- [0.3.x](./legacy/CHANGELOG-v0.3.x.md)
+- [0.2.x](./legacy/CHANGELOG-v0.2.x.md)
+- [0.1.x](./legacy/CHANGELOG-v0.1.x.md)
+
 ## [0.9.0](https://github.com/BTMuli/TeyvatGuide/releases/v0.9.0) (2025-12-20)
 
 - 🍱 更新卡池数据，修正卡池数据异常导致的UP错误 [`#175`](https://github.com/BTMuli/TeyvatGuide/issues/175)

@@ -15,8 +15,8 @@ Update: 2025-11-19
 
 相关项目：
 
-+ [SnapHutaoExporter|Scighost](https://github.com/Scighost/SnapHutaoExporter)
-+ [HutaoRescure|Cocogoat](https://hutao-rescue.cocogoat.work)
+- [SnapHutaoExporter|Scighost](https://github.com/Scighost/SnapHutaoExporter)
+- [HutaoRescure|Cocogoat](https://hutao-rescue.cocogoat.work)
 
 ## 导出数据JSON文件
 
@@ -31,7 +31,7 @@ Update: 2025-11-19
 
 **注意，数据导入仅为单向，除祈愿数据外均会存在数据丢失，请保留原始数据。**
 
-+ 祈愿数据：祈愿页面选择 `导入(V4)` 并选择导出的 JSON 文件即可。
-+ 深渊数据：深渊页面顶部选择 `导入` 并选择导出的 JSON 文件即可。
-+ 剧诗数据：剧诗页面顶部选择 `导入` 并选择导出的 JSON 文件即可。
-+ 危战数据：危战页面顶部选择 `导入` 并选择导出的 JSON 文件即可。
+- 祈愿数据：祈愿页面选择 `导入(V4)` 并选择导出的 JSON 文件即可。
+- 深渊数据：深渊页面顶部选择 `导入` 并选择导出的 JSON 文件即可。
+- 剧诗数据：剧诗页面顶部选择 `导入` 并选择导出的 JSON 文件即可。
+- 危战数据：危战页面顶部选择 `导入` 并选择导出的 JSON 文件即可。

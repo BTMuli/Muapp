@@ -9,7 +9,6 @@ Update: 2024-11-08
 >
 > 更新于 `2024-11-08 15:30:08`
 
-
 ## [v0.6.1](https://github.com/BTMuli/BangumiToday/releases/tag/v0.6.1) (2024-11-08)
 
 尝试性的构建一下Store，不知道能不能过审。

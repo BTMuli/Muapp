@@ -14,7 +14,14 @@ export default defineConfig({
     // https://vitepress.dev/reference/default-theme-config
     logo: "/logo.png",
     nav: [
-      { text: "TeyvatGuide", link: "/docs/TeyvatGuide/index" },
+      {
+        text: "TeyvatGuide",
+        items: [
+          { text: "Guide", link: "/docs/TeyvatGuide/index" },
+          { text: "CHANGELOG", link: "/docs/TeyvatGuide/changelogs.md" },
+          { text: "Privacy", link: "/docs/TeyvatGuide/privacy.md" },
+        ],
+      },
       { text: "ShufflePlay", link: "/docs/ShufflePlay/index" },
       { text: "BangumiToday", link: "/docs/BangumiToday/index" },
     ],
