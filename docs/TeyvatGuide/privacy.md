@@ -1,17 +1,15 @@
 ---
 Author: 目棃
-Description: TeyvatGuide隐私政策
+Description: TeyvatGuide 隐私政策
 Date: 2023-09-14
-Update: 2025-12-29
+Update: 2026-01-13
 ---
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2023-09-14 21:25:23`
 >
-> 更新于 `2025-12-29 18:56:09`
+> 更新于 `2026-01-13 16:32:07`
 
 # 隐私政策
-
-> 本文参考自 [Snap Hutao](https://pages.hut.ao/zh/statements/privacy-notice.html)
 
 ## 个人信息数据
 
@@ -47,3 +45,9 @@ Teyvat Guide 根据用户操作，可选的使用用户数据。
 - 用户的 Cookie、Token 等
 
 上述数据均只存储于本地数据库，不会上传任何数据。
+
+## 胡桃云
+
+自 **0.9.1** 版本起，Teyvat Guide 新增胡桃云账号&祈愿服务的相关支持，用户登录胡桃云时将会上传机器码。
+
+相关数据处理详见相关代码。
