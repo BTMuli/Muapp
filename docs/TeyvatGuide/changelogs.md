@@ -25,6 +25,7 @@ Update: 2025-12-20
 
 旧版本更新日志
 
+- [0.8.x](./legacy/CHANGELOG-v0.8.x.md)
 - [0.7.x](./legacy/CHANGELOG-v0.7.x.md)
 - [0.6.x](./legacy/CHANGELOG-v0.6.x.md)
 - [0.5.x](./legacy/CHANGELOG-v0.5.x.md)
