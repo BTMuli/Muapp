@@ -2,12 +2,12 @@
 Author: 目棃
 Description: TeyvatGuide更新日志
 Date: 2023-09-15
-Update: 2026-01-14
+Update: 2026-01-19
 ---
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2023-09-15 18:39:03`
 >
-> 更新于 `2026-01-14 01:13:17`
+> 更新于 `2026-01-19 12:48:37`
 
 # CHANGELOG
 
@@ -33,6 +33,11 @@ Update: 2026-01-14
 - [0.3.x](./legacy/CHANGELOG-v0.3.x.md)
 - [0.2.x](./legacy/CHANGELOG-v0.2.x.md)
 - [0.1.x](./legacy/CHANGELOG-v0.1.x.md)
+
+## [0.9.3](https://github.com/BTMuli/TeyvatGuide/releases/v0.9.3) (2025-01-19)
+
+- 🐛 修复导入调用参数异常
+- 🚸 设置页胡桃云用户信息刷新防抖处理
 
 ## [0.9.2](https://github.com/BTMuli/TeyvatGuide/releases/v0.9.2) (2025-01-18)
 
