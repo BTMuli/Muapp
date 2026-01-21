@@ -2,12 +2,12 @@
 Author: 目棃
 Description: TeyvatGuide更新日志
 Date: 2023-09-15
-Update: 2026-01-19
+Update: 2026-01-22
 ---
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2023-09-15 18:39:03`
 >
-> 更新于 `2026-01-19 12:48:37`
+> 更新于 `2026-01-22 01:47:26`
 
 # CHANGELOG
 
@@ -33,6 +33,12 @@ Update: 2026-01-19
 - [0.3.x](./legacy/CHANGELOG-v0.3.x.md)
 - [0.2.x](./legacy/CHANGELOG-v0.2.x.md)
 - [0.1.x](./legacy/CHANGELOG-v0.1.x.md)
+
+## [0.9.4](https://github.com/BTMuli/TeyvatGuide/releases/v0.9.4) (2025-01-22)
+
+- 🐛 修复`msi`版本导入`dll`调用路径异常，捕获`dll`路径异常错误
+- 🎨 调整商店版本`dll`检测逻辑，存在时不复制
+- 🚸 调整导入相关提示文本
 
 ## [0.9.3](https://github.com/BTMuli/TeyvatGuide/releases/v0.9.3) (2025-01-19)
 
