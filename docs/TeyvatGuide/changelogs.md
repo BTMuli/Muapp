@@ -2,12 +2,12 @@
 Author: 目棃
 Description: TeyvatGuide更新日志
 Date: 2023-09-15
-Update: 2026-02-25
+Update: 2026-02-26
 ---
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2023-09-15 18:39:03`
 >
-> 更新于 `2026-02-25 23:53:47`
+> 更新于 `2026-02-26 18:34:15`
 
 # CHANGELOG
 
@@ -33,6 +33,14 @@ Update: 2026-02-25
 - [0.3.x](./legacy/CHANGELOG-v0.3.x.md)
 - [0.2.x](./legacy/CHANGELOG-v0.2.x.md)
 - [0.1.x](./legacy/CHANGELOG-v0.1.x.md)
+
+## [0.9.7](https://github.com/BTMuli/TeyvatGuide/releases/v0.9.7) (2026-02-26)
+
+- 🐛 修复脚本页面账号切换异常
+- 🚸 调整游戏安装目录选取逻辑，调整大小写处理 [`#219`](https://github.com/BTMuli/TeyvatGuide/issues/219)
+- 💄 替换部分侧边栏图标
+- 💄 调整浅色模式下滚动条可见度
+- 💄 调整部分页面UI
 
 ## [0.9.6](https://github.com/BTMuli/TeyvatGuide/releases/v0.9.6) (2026-02-26)
 
