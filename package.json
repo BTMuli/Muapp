@@ -1,5 +1,5 @@
 {
-  "packageManager": "pnpm@10.33.0",
+  "packageManager": "pnpm@10.33.2",
   "scripts": {
     "dev": "vitepress dev",
     "build": "vitepress build",
@@ -7,7 +7,7 @@
     "fmt": "prettier --write ."
   },
   "devDependencies": {
-    "prettier": "^3.8.2",
+    "prettier": "^3.8.3",
     "vitepress": "1.6.4"
   }
 }
