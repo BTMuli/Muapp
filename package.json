@@ -1,5 +1,5 @@
 {
-  "packageManager": "pnpm@^10",
+  "packageManager": "pnpm@10.33.4",
   "scripts": {
     "dev": "vitepress dev",
     "build": "vitepress build",
