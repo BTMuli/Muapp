@@ -23,6 +23,12 @@ Update: 2026-05-28
 
 [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/BTMuli/TeyvatGuide?include_prereleases&style=for-the-badge)](https://github.com/BTMuli/TeyvatGuide/releases/latest)
 
+## [0.10.4](https://github.com/BTMuli/TeyvatGuide/releases/v0.10.4) (2026-06-10)
+
+- 🍱 更新卡池信息
+- 🚸 调整扫码登录提示文本
+- 🚸 米社打卡执行后延迟更新任务状态
+
 ## [0.10.3](https://github.com/BTMuli/TeyvatGuide/releases/v0.10.3) (2026-05-28)
 
 - 🍱 更新卡池信息
