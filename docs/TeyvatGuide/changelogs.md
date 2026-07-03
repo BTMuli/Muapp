@@ -7,7 +7,7 @@ Update: 2026-07-03
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2023-09-15 18:39:03`
 >
-> 更新于 `2026-07-03 11:53:48`
+> 更新于 `2026-07-03 12:48:19`
 
 # CHANGELOG
 
@@ -24,7 +24,7 @@ Update: 2026-07-03
 [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/BTMuli/TeyvatGuide?include_prereleases&style=for-the-badge)](https://github.com/BTMuli/TeyvatGuide/releases/latest)
 
 
-## [0.11.1](https://github.com/BTMuli/TeyvatGuide/releases/v0.11.0) (2026-07-03)
+## [0.11.1](https://github.com/BTMuli/TeyvatGuide/releases/v0.11.1) (2026-07-03)
 
 - 🐛 修正6.7卡池开始时间，修复历史祈愿计算异常
 - 💄 首页用户祈愿组件补充遗漏的样式，修复渲染异常
