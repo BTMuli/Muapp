@@ -23,6 +23,16 @@ Update: 2026-08-12
 
 [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/BTMuli/TeyvatGuide?include_prereleases&style=for-the-badge)](https://github.com/BTMuli/TeyvatGuide/releases/latest)
 
+## [0.11.4](https://github.com/BTMuli/TeyvatGuide/releases/v0.11.4) (2026-08-13)
+
+- 🐛 修复背包导入底部显示计数异常
+- 🐛 修复幽境危战页面加载异常
+- 🐛 修复增量刷新导致的数据缺失
+- 💄 优化首页素材日历&养成计划组件UI&交互
+- 💄 优化养成计划页面UI&交互
+- ⏪️ 回退养成计划缺失材料排序逻辑
+- 💄 回退养成计划缺失材料排序逻辑
+
 ## [0.11.3](https://github.com/BTMuli/TeyvatGuide/releases/v0.11.3) (2026-08-12)
 
 - 🍱 更新7.0版本游戏资源
