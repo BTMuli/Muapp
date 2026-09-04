@@ -23,6 +23,13 @@ Update: 2026-08-30
 
 [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/BTMuli/TeyvatGuide?include_prereleases&style=for-the-badge)](https://github.com/BTMuli/TeyvatGuide/releases/latest)
 
+## [0.12.1](https://github.com/BTMuli/TeyvatGuide/releases/v0.12.0) (2026-09-04)
+
+- 🐛 修复商店版应用数据目录无法打开
+- 🐛 修复游戏安装页面B服启动错误启动官服
+- ✨ Windows 托盘右键添加“游戏启动”入口
+- ♻️ 成就UI&数据结构改版
+
 ## [0.12.0](https://github.com/BTMuli/TeyvatGuide/releases/v0.12.0) (2026-08-30)
 
 - 🍱 更新 7.0 下半卡池数据
