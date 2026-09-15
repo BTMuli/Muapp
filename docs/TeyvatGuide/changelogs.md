@@ -2,12 +2,12 @@
 Author: 目棃
 Description: TeyvatGuide更新日志
 Date: 2023-09-15
-Update: 2026-08-30
+Update: 2026-09-15
 ---
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2023-09-15 18:39:03`
 >
-> 更新于 `2026-08-30 21:10:55`
+> 更新于 `2026-09-15 10:59:12`
 
 # CHANGELOG
 
@@ -22,6 +22,21 @@ Update: 2026-08-30
 如有使用上的问题或者建议，可以加入[反馈群](https://h5.qun.qq.com/s/3cgX0hJ4GA)进行反馈。
 
 [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/BTMuli/TeyvatGuide?include_prereleases&style=for-the-badge)](https://github.com/BTMuli/TeyvatGuide/releases/latest)
+
+## [0.12.2](https://github.com/BTMuli/TeyvatGuide/releases/v0.12.2) (2026-09-15)
+
+- ✨ 战绩/高难挑战页面添加右侧悬浮TOC
+- ✨ 背包武器/圣遗物新增合并视图
+- ✨ 成就页面新增概览浮窗
+- ✨ 添加材料更新记录折线图
+- 👽️ 更新胡桃云新域名
+- 🚸 游戏安装添加“移除安装登记”按钮
+- 🚸 优化已完成成就排序
+- 🚸 优化成就完成标记交互
+- ♻️ 优化养成计划角色/武器经验计算逻辑，将低级经验材料纳入计算
+- ♻️ 角色列表详情浮窗技能描述/属性分离，组件抽离
+- 🐛 修复养成接口合成结果重复计入库存
+- 🐛 修复帖子卡片频道点击触发异常
 
 ## [0.12.1](https://github.com/BTMuli/TeyvatGuide/releases/v0.12.0) (2026-09-04)
 
