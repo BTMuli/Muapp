@@ -1,6 +1,8 @@
 # Teyvat Guide 主页维护
 
-页面入口是上一级的 `TeyvatGuideHome.vue`，只负责组合区块和连接导航。日常调整内容优先修改本目录的 [content.ts](./content.ts)。
+页面入口是上一级的 `TeyvatGuideHome.vue`，通过共用的 `ShowcaseHome.vue` 组合区块和连接导航。BangumiToday 主页也复用这些展示组件；产品内容与配色分别维护。日常调整内容优先修改本目录的 [content.ts](./content.ts)。
+
+Teyvat Guide 专属样式在 `theme.css`，由 `TeyvatGuideHome.vue` 引入，并限定在 `.showcase-home.teyvat-home` 内。调整首屏排版、截图、功能卡片、导航或响应式布局时优先修改这里；`style.css` 保留两页共用的基础样式。
 
 ## 修改文案和链接
 
@@ -58,20 +60,20 @@
 
 ## 修改结构或交互
 
-| 文件                       | 职责                                             |
-| -------------------------- | ------------------------------------------------ |
-| `ShowcaseHeader.vue`       | 固定顶部导航                                     |
-| `ShowcaseIntro.vue`        | 首屏                                             |
-| `ShowcaseOverview.vue`     | 功能总览和分类轮播                               |
-| `ShowcaseFeature.vue`      | 通用功能区块                                     |
-| `SectionCopy.vue`          | 功能区块共用的标题、正文和要点                   |
-| `ShotGallery.vue`          | 截图轮播和缩略图                                 |
-| `ShowcaseOutro.vue`        | 下载和文档入口                                   |
-| `ShowcaseLink.vue`         | 共用链接，处理站内前缀和外部链接                 |
-| `ShowcaseNavigation.vue`   | 右侧导航和页码                                   |
-| `useShowcaseNavigation.ts` | 滚动、键盘导航、减少动态效果偏好                 |
-| `useAutoAdvance.ts`        | 总览与截图共用的轮播状态及计时器清理             |
-| `types.ts`                 | 内容字段类型                                     |
-| `style.css`                | 展示页样式和响应式布局，限定在 `.teyvat-home` 内 |
+| 文件                       | 职责                                                                             |
+| -------------------------- | -------------------------------------------------------------------------------- |
+| `ShowcaseHeader.vue`       | 固定顶部导航                                                                     |
+| `ShowcaseIntro.vue`        | 首屏                                                                             |
+| `ShowcaseOverview.vue`     | 功能总览和分类轮播                                                               |
+| `ShowcaseFeature.vue`      | 通用功能区块                                                                     |
+| `SectionCopy.vue`          | 功能区块共用的标题、正文和要点                                                   |
+| `ShotGallery.vue`          | 截图轮播和缩略图                                                                 |
+| `ShowcaseOutro.vue`        | 下载和文档入口                                                                   |
+| `ShowcaseLink.vue`         | 共用链接，处理站内前缀和外部链接                                                 |
+| `ShowcaseNavigation.vue`   | 右侧导航和页码                                                                   |
+| `useShowcaseNavigation.ts` | 滚动、键盘导航、减少动态效果偏好                                                 |
+| `useAutoAdvance.ts`        | 总览与截图共用的轮播状态及计时器清理                                             |
+| `types.ts`                 | 内容字段类型                                                                     |
+| `style.css`                | 共用展示样式和响应式布局，限定在 `.showcase-home` 内；默认使用 Teyvat Guide 配色 |
 
 调整内容后可用 `pnpm dev` 预览，用 `pnpm build` 检查静态构建。

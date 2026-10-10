@@ -5,6 +5,7 @@ import type { ShowcaseImage } from "./types";
 
 const props = defineProps<{
   images: ShowcaseImage[];
+  brandLabel: string;
   active: boolean;
   paused: boolean;
   interval: number;
@@ -43,7 +44,7 @@ const { index, hovered, focused } = useAutoAdvance(
         ><span v-if="images.length > 1" class="gallery-index"
           >{{ String(index + 1).padStart(2, "0") }} /
           {{ String(images.length).padStart(2, "0") }}</span
-        ><span v-else>TEYVAT GUIDE</span>
+        ><span v-else>{{ brandLabel }}</span>
       </figcaption>
     </figure>
     <div

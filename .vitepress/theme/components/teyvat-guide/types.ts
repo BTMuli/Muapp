@@ -54,7 +54,7 @@ export interface FeatureBoardPage {
   kicker: string;
   title: string;
   detail: string;
-  items: { icon: string; label: string }[];
+  items: { icon?: string; label: string }[];
 }
 
 export interface ShowcaseOverview extends ShowcaseSection, ShowcaseCopy {

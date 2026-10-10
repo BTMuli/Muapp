@@ -56,13 +56,20 @@ const board = computed(() => props.content.boards[index.value]);
         <Transition name="board" mode="out-in">
           <div :key="index" class="board-grid">
             <div
-              v-for="item in board.items"
+              v-for="(item, itemIndex) in board.items"
               :key="item.label"
               class="board-item"
             >
-              <img :src="withBase(item.icon)" alt="" loading="lazy" /><span>{{
-                item.label
+              <img
+                v-if="item.icon"
+                :src="withBase(item.icon)"
+                alt=""
+                loading="lazy"
+              />
+              <span v-else class="board-item-index" aria-hidden="true">{{
+                String(itemIndex + 1).padStart(2, "0")
               }}</span>
+              <span>{{ item.label }}</span>
             </div>
           </div>
         </Transition>

@@ -5,6 +5,7 @@ import type { ShowcaseFeature } from "./types";
 
 defineProps<{
   content: ShowcaseFeature;
+  brandLabel: string;
   ordinal: number;
   active: boolean;
   paused: boolean;
@@ -19,6 +20,7 @@ defineProps<{
     :class="{
       'split-reverse': content.layout === 'reverse',
       'feature-wide': content.layout === 'wide',
+      'feature-text-only': content.images.length === 0,
       'is-active': active,
     }"
     :style="{ '--accent': content.accent }"
@@ -31,7 +33,9 @@ defineProps<{
         :eyebrow="`${String(ordinal).padStart(2, '0')} · ${content.en}`"
       />
       <ShotGallery
+        v-if="content.images.length"
         :images="content.images"
+        :brand-label="brandLabel"
         :active="active"
         :paused="paused"
         :interval="interval"
