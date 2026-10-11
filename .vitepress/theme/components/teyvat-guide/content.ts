@@ -17,18 +17,6 @@ export const urls = {
 
 // key 对应 public/teyvat-guide/screenshots/ 下的同名 WebP 文件。
 export const screenshotLabels = {
-  home: "首页与实时便笺",
-  cultivation: "养成计划",
-  gacha: "祈愿记录",
-  "gacha-chart": "祈愿统计",
-  achievements: "成就管理",
-  record: "原神战绩",
-  "wiki-character": "角色图鉴",
-  "wiki-weapon": "武器图鉴",
-  "wiki-relic": "圣遗物图鉴",
-  "wiki-material": "材料图鉴",
-  bag: "背包管理",
-  scripts: "实用脚本",
   settings: "应用设置",
   game: "游戏安装管理",
 };
@@ -39,6 +27,11 @@ function shots(...names: (keyof typeof screenshotLabels)[]): ShowcaseImage[] {
     label: screenshotLabels[name],
   }));
 }
+
+const cultivationOverview: ShowcaseImage = {
+  src: "/teyvat-guide/screenshots/cultivation-overview.webp",
+  label: "养成计划",
+};
 
 // 数组顺序就是页面展示顺序；导航和页码自动同步。
 // layout 可选 default / reverse / wide，分别为文字在左、文字在右、宽截图。
@@ -52,7 +45,66 @@ const features: ShowcaseFeature[] = [
     description:
       "查看当前卡池、近期活动和每日素材。登录后，树脂、委托、洞天宝钱与探索派遣的状态也能在首页集中查看。",
     bullets: ["首页组件按需显示", "多账号实时便笺，支持游戏签到"],
-    images: shots("home"),
+    images: [
+      {
+        src: "/teyvat-guide/screenshots/home-overview.webp",
+        label: "首页与实时便笺",
+      },
+      { src: "/teyvat-guide/screenshots/home-events.webp", label: "近期活动" },
+      {
+        src: "/teyvat-guide/screenshots/home-materials.webp",
+        label: "素材日历与养成计划",
+      },
+      {
+        src: "/teyvat-guide/screenshots/home-widgets.webp",
+        label: "首页组件设置",
+      },
+    ],
+  },
+  {
+    id: "community",
+    label: "资讯与社区",
+    en: "NEWS & COMMUNITY",
+    accent: "#b6c69a",
+    layout: "wide",
+    title: ["公告与热帖，", "随手浏览。"],
+    description:
+      "查看游戏公告、活动与官方资讯，在不同游戏频道间切换。浏览社区帖子和回复，也能在应用内阅读公告、观看视频。",
+    bullets: ["游戏公告、活动资讯与频道切换", "帖子搜索、回复浏览与视频播放"],
+    images: [
+      {
+        src: "/teyvat-guide/screenshots/community-announcements.webp",
+        label: "游戏公告",
+      },
+      {
+        src: "/teyvat-guide/screenshots/community-ingame-announcements.webp",
+        label: "游戏内公告",
+      },
+      {
+        src: "/teyvat-guide/screenshots/community-announcement-detail.webp",
+        label: "公告详情",
+      },
+      {
+        src: "/teyvat-guide/screenshots/community-news.webp",
+        label: "官方资讯",
+      },
+      {
+        src: "/teyvat-guide/screenshots/community-channels.webp",
+        label: "游戏频道切换",
+      },
+      {
+        src: "/teyvat-guide/screenshots/community-posts.webp",
+        label: "社区帖子",
+      },
+      {
+        src: "/teyvat-guide/screenshots/community-post-replies.webp",
+        label: "帖子详情与回复",
+      },
+      {
+        src: "/teyvat-guide/screenshots/community-video.webp",
+        label: "帖子视频播放",
+      },
+    ],
   },
   {
     id: "cultivation",
@@ -64,7 +116,32 @@ const features: ShowcaseFeature[] = [
     description:
       "为角色、武器和天赋设置养成目标，汇总所需材料并对照背包库存，按当天开放的素材副本安排刷取。",
     bullets: ["集中管理多个养成目标", "查看材料缺口与今日可刷素材"],
-    images: shots("cultivation", "wiki-material", "bag"),
+    images: [
+      {
+        src: "/teyvat-guide/screenshots/cultivation-overview.webp",
+        label: "养成计划",
+      },
+      {
+        src: "/teyvat-guide/screenshots/cultivation-summary.webp",
+        label: "计划材料汇总",
+      },
+      {
+        src: "/teyvat-guide/screenshots/cultivation-target.webp",
+        label: "单项目标汇总",
+      },
+      {
+        src: "/teyvat-guide/screenshots/cultivation-editor.webp",
+        label: "养成目标编辑",
+      },
+      {
+        src: "/teyvat-guide/screenshots/cultivation-calendar.webp",
+        label: "素材日历目标详情",
+      },
+      {
+        src: "/teyvat-guide/screenshots/cultivation-home.webp",
+        label: "首页养成计划",
+      },
+    ],
   },
   {
     id: "gacha",
@@ -76,7 +153,19 @@ const features: ShowcaseFeature[] = [
     description:
       "获取并保存祈愿历史，查看各类卡池的五星记录与统计。支持 UIGF 数据导入、导出，方便迁移已有记录。",
     bullets: ["按卡池查看记录和统计", "支持 UIGF v3.0 / v4.2 与千星奇域颂愿"],
-    images: shots("gacha", "gacha-chart"),
+    images: [
+      {
+        src: "/teyvat-guide/screenshots/gacha-overview.webp",
+        label: "数据概览",
+      },
+      { src: "/teyvat-guide/screenshots/gacha-chart.webp", label: "图表概览" },
+      { src: "/teyvat-guide/screenshots/gacha-table.webp", label: "数据表格" },
+      { src: "/teyvat-guide/screenshots/gacha-reruns.webp", label: "复刻周期" },
+      {
+        src: "/teyvat-guide/screenshots/gacha-history.webp",
+        label: "过往祈愿",
+      },
+    ],
   },
   {
     id: "achievements",
@@ -87,7 +176,24 @@ const features: ShowcaseFeature[] = [
     description:
       "按成就系列查看完成进度，搜索目标、隐藏已完成项目。支持 UIAF 数据交换和内置 Yae 识别导入。",
     bullets: ["按系列浏览、搜索与筛选", "支持多个存档与成就数据导入导出"],
-    images: shots("achievements"),
+    images: [
+      {
+        src: "/teyvat-guide/screenshots/achievements-list.webp",
+        label: "成就列表",
+      },
+      {
+        src: "/teyvat-guide/screenshots/achievements-detail.webp",
+        label: "成就详情",
+      },
+      {
+        src: "/teyvat-guide/screenshots/achievements-namecard.webp",
+        label: "系列名片",
+      },
+      {
+        src: "/teyvat-guide/screenshots/achievements-filter.webp",
+        label: "隐藏已完成",
+      },
+    ],
   },
   {
     id: "record",
@@ -99,7 +205,45 @@ const features: ShowcaseFeature[] = [
     description:
       "集中查看活跃天数、角色信息和世界探索数据，也能查询深境螺旋、幻想真境剧诗与幽境危战的挑战情况。",
     bullets: ["角色、探索与战绩总览", "查看挑战数据，生成分享图片"],
-    images: shots("record"),
+    images: [
+      {
+        src: "/teyvat-guide/screenshots/record-overview.webp",
+        label: "战绩总览",
+      },
+      {
+        src: "/teyvat-guide/screenshots/record-exploration.webp",
+        label: "世界探索",
+      },
+      {
+        src: "/teyvat-guide/screenshots/record-exploration-detail.webp",
+        label: "区域探索详情",
+      },
+      {
+        src: "/teyvat-guide/screenshots/record-characters.webp",
+        label: "角色列表",
+      },
+      {
+        src: "/teyvat-guide/screenshots/record-character-filter.webp",
+        label: "角色筛选",
+      },
+      {
+        src: "/teyvat-guide/screenshots/record-character-detail.webp",
+        label: "角色详情",
+      },
+      {
+        src: "/teyvat-guide/screenshots/record-character-talent.webp",
+        label: "天赋详情",
+      },
+      { src: "/teyvat-guide/screenshots/record-abyss.webp", label: "深境螺旋" },
+      {
+        src: "/teyvat-guide/screenshots/record-theater.webp",
+        label: "幻想真境剧诗",
+      },
+      {
+        src: "/teyvat-guide/screenshots/record-onslaught.webp",
+        label: "幽境危战",
+      },
+    ],
   },
   {
     id: "wiki",
@@ -111,12 +255,26 @@ const features: ShowcaseFeature[] = [
     description:
       "通过名称搜索角色与武器，预览武器等级属性，按分类筛选材料。圣遗物套装、名片、食物和书籍资料也能一起查阅。",
     bullets: ["名称搜索、分类筛选与排序", "查阅属性、来源与养成材料"],
-    images: shots(
-      "wiki-character",
-      "wiki-weapon",
-      "wiki-relic",
-      "wiki-material",
-    ),
+    images: [
+      {
+        src: "/teyvat-guide/screenshots/wiki-character.webp",
+        label: "角色图鉴",
+      },
+      {
+        src: "/teyvat-guide/screenshots/wiki-character-voice.webp",
+        label: "角色语音",
+      },
+      { src: "/teyvat-guide/screenshots/wiki-weapon.webp", label: "武器图鉴" },
+      {
+        src: "/teyvat-guide/screenshots/wiki-namecard.webp",
+        label: "名片图鉴",
+      },
+      {
+        src: "/teyvat-guide/screenshots/wiki-material.webp",
+        label: "材料图鉴",
+      },
+      { src: "/teyvat-guide/screenshots/wiki-relic.webp", label: "圣遗物图鉴" },
+    ],
   },
   {
     id: "bag",
@@ -127,7 +285,42 @@ const features: ShowcaseFeature[] = [
     description:
       "使用内置 Yae 获取背包中的材料、武器和圣遗物，查看物品详情与数量，为养成计划提供库存参考。",
     bullets: ["材料、武器与圣遗物分类管理", "结合养成目标查看材料库存"],
-    images: shots("bag", "cultivation"),
+    images: [
+      {
+        src: "/teyvat-guide/screenshots/bag-materials.webp",
+        label: "背包材料",
+      },
+      {
+        src: "/teyvat-guide/screenshots/bag-material-history.webp",
+        label: "物品更新记录",
+      },
+      {
+        src: "/teyvat-guide/screenshots/bag-food-detail.webp",
+        label: "料理详情",
+      },
+      {
+        src: "/teyvat-guide/screenshots/bag-book-detail.webp",
+        label: "书籍正文",
+      },
+      { src: "/teyvat-guide/screenshots/bag-weapons.webp", label: "背包武器" },
+      {
+        src: "/teyvat-guide/screenshots/bag-weapon-groups.webp",
+        label: "武器分组",
+      },
+      {
+        src: "/teyvat-guide/screenshots/bag-weapon-group-detail.webp",
+        label: "武器分组详情",
+      },
+      {
+        src: "/teyvat-guide/screenshots/bag-relic-groups.webp",
+        label: "圣遗物分组",
+      },
+      {
+        src: "/teyvat-guide/screenshots/bag-relic-group-detail.webp",
+        label: "圣遗物分组详情",
+      },
+      { src: "/teyvat-guide/screenshots/bag-relics.webp", label: "背包圣遗物" },
+    ],
   },
   {
     id: "scripts",
@@ -139,7 +332,24 @@ const features: ShowcaseFeature[] = [
     description:
       "在一个入口完成米游币每日任务和游戏签到。支持多个账号，执行结果与进度可以直接查看。",
     bullets: ["米游币每日任务与游戏签到", "多账号任务集中执行"],
-    images: shots("scripts"),
+    images: [
+      {
+        src: "/teyvat-guide/screenshots/scripts-verification.webp",
+        label: "打卡验证",
+      },
+      {
+        src: "/teyvat-guide/screenshots/scripts-checkin-test.webp",
+        label: "打卡测试",
+      },
+      {
+        src: "/teyvat-guide/screenshots/scripts-coin-history.webp",
+        label: "米游币记录",
+      },
+      {
+        src: "/teyvat-guide/screenshots/scripts-tasks.webp",
+        label: "任务与输出日志",
+      },
+    ],
   },
   {
     id: "settings",
@@ -151,7 +361,26 @@ const features: ShowcaseFeature[] = [
     description:
       "管理游戏安装与启动，切换浅色或深色主题，备份与恢复应用数据。支持扫码、验证码和 Cookie 登录，并可在多个账号间切换。",
     bullets: ["支持 Windows 与 macOS", "游戏安装管理、数据备份与胡桃导入"],
-    images: shots("settings", "game"),
+    images: [
+      { src: "/teyvat-guide/screenshots/settings.webp", label: "应用设置" },
+      { src: "/teyvat-guide/screenshots/game.webp", label: "游戏安装管理" },
+      {
+        src: "/teyvat-guide/screenshots/game-install-confirm.webp",
+        label: "游戏安装确认",
+      },
+      {
+        src: "/teyvat-guide/screenshots/game-server-switch.webp",
+        label: "服务器转换",
+      },
+      {
+        src: "/teyvat-guide/screenshots/game-voice-packs.webp",
+        label: "配音包管理",
+      },
+      {
+        src: "/teyvat-guide/screenshots/game-install-overview.webp",
+        label: "游戏安装首页",
+      },
+    ],
   },
 ];
 
@@ -212,7 +441,7 @@ const boards: FeatureBoardPage[] = [
       { icon: "/teyvat-guide/icons/setting.svg", label: "缓存管理" },
       { icon: "/teyvat-guide/icons/miyoushe.webp", label: "内嵌米游社" },
       { icon: "/teyvat-guide/icons/toolbox.webp", label: "实用脚本" },
-      { icon: "/teyvat-guide/icons/lumine.webp", label: "胡桃云支持" },
+      { icon: "/teyvat-guide/icons/hutao.webp", label: "胡桃云支持" },
       { icon: "/teyvat-guide/icons/launcher.webp", label: "安装与启动" },
     ],
   },
@@ -230,8 +459,12 @@ export const teyvatGuideContent: ShowcaseContent = {
     navigationLabel: "文档与下载",
     pauseLabel: "暂停轮播",
     resumeLabel: "继续轮播",
-    links: [{ label: "更新日志", href: urls.changelogs }],
-    download: { label: "下载应用", href: urls.store, external: true },
+    links: [{ label: "更新日志", href: "/docs/TeyvatGuide/changelogs.html" }],
+    download: {
+      label: "下载应用",
+      href: "https://apps.microsoft.com/store/detail/9NLBNNNBNSJN",
+      external: true,
+    },
   },
   intro: {
     id: "intro",
@@ -246,11 +479,15 @@ export const teyvatGuideContent: ShowcaseContent = {
     actions: [
       {
         label: "Windows 下载",
-        href: urls.store,
+        href: "https://apps.microsoft.com/store/detail/9NLBNNNBNSJN",
         external: true,
         primary: true,
       },
-      { label: "macOS / GitHub", href: urls.releases, external: true },
+      {
+        label: "macOS / GitHub",
+        href: "https://github.com/BTMuli/TeyvatGuide/releases",
+        external: true,
+      },
     ],
     scrollLabel: "向下滑动，浏览功能",
   },
@@ -282,18 +519,26 @@ export const teyvatGuideContent: ShowcaseContent = {
     actions: [
       {
         label: "微软商店下载",
-        href: urls.store,
+        href: "https://apps.microsoft.com/store/detail/9NLBNNNBNSJN",
         external: true,
         primary: true,
       },
-      { label: "GitHub Releases", href: urls.releases, external: true },
+      {
+        label: "GitHub Releases",
+        href: "https://github.com/BTMuli/TeyvatGuide/releases",
+        external: true,
+      },
     ],
     documentNavigationLabel: "使用文档",
     documentLinks: [
-      { label: "查看更新日志", href: urls.changelogs },
-      { label: "从胡桃导入", href: urls.importHutao },
-      { label: "隐私政策", href: urls.privacy },
-      { label: "项目源码", href: urls.project, external: true },
+      { label: "查看更新日志", href: "/docs/TeyvatGuide/changelogs.html" },
+      { label: "从胡桃导入", href: "/docs/TeyvatGuide/import-hutao-db.html" },
+      { label: "隐私政策", href: "/docs/TeyvatGuide/privacy.html" },
+      {
+        label: "项目源码",
+        href: "https://github.com/BTMuli/TeyvatGuide",
+        external: true,
+      },
     ],
     fineprint: "Windows · macOS",
     backToTopLabel: "回到顶部 ↑",

@@ -1,0 +1,143 @@
+.showcase-home.bangumi-home {
+  --bg: #100d18;
+  --panel: rgba(31, 22, 43, 0.78);
+  --panel-strong: #1c1626;
+  --ink: #f6eff5;
+  --muted: #b8afc3;
+  --muted-2: #9a8fa8;
+  --brand-color: #f2a3bc;
+  --brand-soft: #f9d0de;
+  --line: rgba(232, 214, 239, 0.16);
+  --secondary-glow: rgba(166, 135, 224, 0.15);
+  --screen-start: rgba(16, 13, 24, 0.98);
+  --screen-end: rgba(26, 18, 36, 0.74);
+  --intro-end: #201529;
+  --overview-end: #1b1528;
+  --board-start: rgba(36, 26, 49, 0.96);
+  --board-end: rgba(23, 17, 33, 0.94);
+  --caption-bg: rgba(20, 14, 29, 0.92);
+  --gallery-bg: #171220;
+  --cta-panel: rgba(32, 22, 43, 0.74);
+  --cta-glow: rgba(166, 135, 224, 0.15);
+  --header-start: #100d18f0;
+  --header-end: #100d1880;
+  --progress-end: #bda6ed;
+  --showcase-header-bg: color-mix(in srgb, var(--bg) 82%, transparent);
+  --showcase-intro-bg:
+    radial-gradient(
+      ellipse at 50% 34%,
+      color-mix(in srgb, var(--brand-color) 10%, transparent),
+      transparent 60%
+    ),
+    radial-gradient(
+      ellipse at 85% 80%,
+      rgba(166, 135, 224, 0.07),
+      transparent 50%
+    ),
+    linear-gradient(155deg, var(--bg), var(--intro-end));
+  --showcase-body-color: #d5c8dd;
+  --showcase-detail-color: #d8cddd;
+  --showcase-label-color: #d0c3d9;
+  --showcase-action-ink: #2a1420;
+  --showcase-frame-border: var(--line);
+  --showcase-board-border: var(--line);
+  --showcase-nav-bg: color-mix(in srgb, var(--bg) 66%, transparent);
+  --showcase-nav-tooltip-bg: var(--panel-strong);
+}
+
+.showcase-home.bangumi-home .intro h1 span:last-child {
+  background: linear-gradient(115deg, #f9d0de 15%, #f2a3bc 55%, #bda6ed);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.showcase-home.bangumi-home .document-links {
+  color: var(--showcase-detail-color);
+}
+
+.showcase-home.bangumi-home .board-brand,
+.showcase-home.bangumi-home .board-title {
+  color: var(--ink);
+}
+
+.showcase-home.bangumi-home .board-item .board-item-index {
+  width: 32px;
+  height: 32px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  color: var(--accent);
+  font-size: 13px;
+}
+
+.showcase-home.bangumi-home .dot:not(.active)::before {
+  border-color: rgba(232, 214, 239, 0.48);
+}
+
+/* 无图功能区保持完整单栏，补图后自动使用共用图文布局。 */
+.showcase-home.bangumi-home .screen.feature-text-only .layout {
+  width: min(1120px, 100%);
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+}
+
+.showcase-home.bangumi-home .screen.feature-text-only .copy {
+  max-width: 900px;
+}
+
+.showcase-home.bangumi-home .screen.feature-text-only .copy h2 {
+  font-size: clamp(34px, 4.4vw, 64px);
+}
+
+.showcase-home.bangumi-home .screen.feature-text-only .copy p {
+  max-width: 780px;
+}
+
+.showcase-home.bangumi-home .screen.feature-text-only .bullets {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 44px;
+  margin-top: 30px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 900px) {
+  .showcase-home.bangumi-home .scroller .screen {
+    padding-right: calc(var(--showcase-gutter) + 24px);
+  }
+
+  .showcase-home.bangumi-home .screen.feature-text-only .copy {
+    max-width: none;
+  }
+
+  .showcase-home.bangumi-home .screen.feature-text-only .copy h2 {
+    font-size: clamp(32px, 7vw, 48px);
+  }
+
+  .showcase-home.bangumi-home .screen.feature-text-only .bullets {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+}
+
+@media (max-width: 560px) {
+  .showcase-home.bangumi-home .scroller .screen {
+    padding-right: 20px;
+  }
+
+  .showcase-home.bangumi-home .screen.feature-text-only .copy h2 {
+    font-size: clamp(28px, 8vw, 40px);
+  }
+
+  .showcase-home.bangumi-home .screen.feature-text-only .bullets {
+    gap: 10px;
+    margin-top: 24px;
+    padding-top: 22px;
+  }
+}
+
+@media (forced-colors: active) {
+  .showcase-home.bangumi-home .intro h1 span:last-child {
+    background: none;
+    -webkit-text-fill-color: currentColor;
+  }
+}

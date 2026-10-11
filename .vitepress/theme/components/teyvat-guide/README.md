@@ -2,7 +2,7 @@
 
 页面入口是上一级的 `TeyvatGuideHome.vue`，通过共用的 `ShowcaseHome.vue` 组合区块和连接导航。BangumiToday 主页也复用这些展示组件；产品内容与配色分别维护。日常调整内容优先修改本目录的 [content.ts](./content.ts)。
 
-Teyvat Guide 专属样式在 `theme.css`，由 `TeyvatGuideHome.vue` 引入，并限定在 `.showcase-home.teyvat-home` 内。调整首屏排版、截图、功能卡片、导航或响应式布局时优先修改这里；`style.css` 保留两页共用的基础样式。
+Teyvat Guide 专属配色在 `theme.css`，由 `TeyvatGuideHome.vue` 引入，并限定在 `.showcase-home.teyvat-home` 内。首屏排版、截图、功能卡片、导航和响应式布局与 BangumiToday 共用上一级的 `showcase-polish.css`，通过产品变量分别控制配色；`style.css` 保留两页共用的基础样式。
 
 ## 修改文案和链接
 
@@ -52,13 +52,15 @@ Teyvat Guide 专属样式在 `theme.css`，由 `TeyvatGuideHome.vue` 引入，�
 
 ## 更新截图和图标
 
-截图放在 `public/teyvat-guide/screenshots/`。现有截图使用 `screenshotLabels` 中的 key 对应同名 WebP，再通过 `shots("home", "gacha")` 选择画面。新增截图时可以扩展这个映射，也可以像上面的示例一样直接填写 `images`。
+截图放在 `public/teyvat-guide/screenshots/`。WebP 截图使用 `screenshotLabels` 中的 key 对应同名文件，再通过 `shots("settings", "game")` 选择画面。首页、养成计划、祈愿记录、成就管理和原神战绩区块直接在 `images` 中配置用户提供的 PNG 原图及标题；`cultivationOverview` 由养成计划与背包区块共用。新增截图时可以扩展映射，也可以像上面的示例一样直接填写 `images`。
 
 图标放在 `public/teyvat-guide/icons/`，在分类卡片的 `items` 中填写 `icon` 路径和 `label`。
 
 建议保持截图完整比例，加入站点前遮挡 UID、邮箱、设备标识和用户目录。素材来源说明见 `public/teyvat-guide/README.md`。
 
 ## 修改结构或交互
+
+多图功能区的缩略图使用单行横向滚动，随自动轮播和手动选择露出当前项；大图右下角的圆点标识当前画面，也可点击切换。悬停、键盘聚焦、顶部暂停及减少动态效果设置仍会暂停自动轮播。此行为由两页共用的 `ShotGallery.vue` 和 `../showcase-polish.css` 维护。
 
 | 文件                       | 职责                                                                             |
 | -------------------------- | -------------------------------------------------------------------------------- |
@@ -75,5 +77,7 @@ Teyvat Guide 专属样式在 `theme.css`，由 `TeyvatGuideHome.vue` 引入，�
 | `useAutoAdvance.ts`        | 总览与截图共用的轮播状态及计时器清理                                             |
 | `types.ts`                 | 内容字段类型                                                                     |
 | `style.css`                | 共用展示样式和响应式布局，限定在 `.showcase-home` 内；默认使用 Teyvat Guide 配色 |
+| `../showcase-polish.css`   | 两页共用的首屏层级、留白、卡片、截图与响应式导航                                 |
+| `theme.css`                | Teyvat Guide 专属配色变量                                                        |
 
 调整内容后可用 `pnpm dev` 预览，用 `pnpm build` 检查静态构建。

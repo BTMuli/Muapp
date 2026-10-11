@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { onMounted, onUnmounted, ref, watch } from "vue";
 import { withBase } from "vitepress";
 import { useAutoAdvance } from "./useAutoAdvance";
 import type { ShowcaseImage } from "./types";
@@ -15,6 +16,39 @@ const { index, hovered, focused } = useAutoAdvance(
   () => props.active && !props.paused,
   props.interval,
 );
+const thumbnails = ref<HTMLElement | null>(null);
+
+function revealThumbnail() {
+  const strip = thumbnails.value;
+  const thumbnail = strip?.children.item(index.value);
+  if (!strip || !thumbnail || !props.active) return;
+
+  const viewport = strip.getBoundingClientRect();
+  const item = thumbnail.getBoundingClientRect();
+  const offset =
+    item.left < viewport.left
+      ? item.left - viewport.left - 2
+      : item.right > viewport.right
+        ? item.right - viewport.right + 2
+        : 0;
+  if (!offset) return;
+
+  strip.scrollTo({
+    left: strip.scrollLeft + offset,
+    behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      ? "auto"
+      : "smooth",
+  });
+}
+
+watch([index, () => props.active, () => props.images], revealThumbnail, {
+  flush: "post",
+});
+onMounted(() => {
+  revealThumbnail();
+  window.addEventListener("resize", revealThumbnail);
+});
+onUnmounted(() => window.removeEventListener("resize", revealThumbnail));
 </script>
 
 <template>
@@ -38,19 +72,33 @@ const { index, hovered, focused } = useAutoAdvance(
             width="1600"
             height="900"
         /></Transition>
+        <div
+          v-if="images.length > 1"
+          class="gallery-dots"
+          role="group"
+          aria-label="截图轮播进度"
+        >
+          <button
+            v-for="(image, dotIndex) in images"
+            :key="image.src"
+            type="button"
+            :class="{ 'is-active': index === dotIndex }"
+            :aria-label="`查看${image.label}（${dotIndex + 1}/${images.length}）`"
+            :aria-pressed="index === dotIndex"
+            :title="image.label"
+            @click="index = dotIndex"
+          />
+        </div>
       </div>
       <figcaption class="shot-caption">
         <strong>{{ images[index].label }}</strong
-        ><span v-if="images.length > 1" class="gallery-index"
-          >{{ String(index + 1).padStart(2, "0") }} /
-          {{ String(images.length).padStart(2, "0") }}</span
-        ><span v-else>{{ brandLabel }}</span>
+        ><span v-if="images.length === 1">{{ brandLabel }}</span>
       </figcaption>
     </figure>
     <div
       v-if="images.length > 1"
+      ref="thumbnails"
       class="mini-grid"
-      :style="{ '--thumb-count': images.length }"
       aria-label="选择展示画面"
     >
       <button

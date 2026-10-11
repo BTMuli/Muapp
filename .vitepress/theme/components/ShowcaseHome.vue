@@ -81,3 +81,4 @@ const { scroller, active, progress, reducedMotion, go, updateScroll, onWheel } =
 </template>
 
 <style src="./teyvat-guide/style.css"></style>
+<style src="./showcase-polish.css"></style>
