@@ -2,12 +2,12 @@
 Author: 目棃
 Description: TeyvatGuide更新日志
 Date: 2023-09-15
-Update: 2026-09-15
+Update: 2026-10-11
 ---
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2023-09-15 18:39:03`
 >
-> 更新于 `2026-09-15 10:59:12`
+> 更新于 `2026-10-11 16:24:35`
 
 # CHANGELOG
 
@@ -22,6 +22,14 @@ Update: 2026-09-15
 如有使用上的问题或者建议，可以加入[反馈群](https://h5.qun.qq.com/s/3cgX0hJ4GA)进行反馈。
 
 [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/BTMuli/TeyvatGuide?include_prereleases&style=for-the-badge)](https://github.com/BTMuli/TeyvatGuide/releases/latest)
+
+## [0.12.5](https://github.com/BTMuli/TeyvatGuide/releases/v0.12.5) (2026-10-11)
+
+- 🍱 更新下半卡池数据
+- ✨ 增加胡桃云账号注册支持
+- ✨ 扫码登录现已可以用于获取祈愿记录&打卡
+- 🐛 修复胡桃用户信息缓存异常
+- 🔧 修正seed_id生成算法
 
 ## [0.12.4](https://github.com/BTMuli/TeyvatGuide/releases/v0.12.4) (2026-09-30)
 
