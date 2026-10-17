@@ -1,0 +1,391 @@
+/* Product palettes follow the showcase homes, with matching light variants. */
+.product-docs.teyvat-docs {
+  --doc-accent: #84602b;
+  --doc-accent-hover: #67471b;
+  --doc-accent-soft: rgba(165, 123, 60, 0.1);
+  --doc-glow: rgba(102, 137, 173, 0.08);
+  --vp-c-bg: #f5f3ee;
+  --vp-c-bg-alt: #eceae4;
+  --vp-c-bg-elv: #fffdf8;
+  --vp-c-bg-soft: #efede6;
+  --vp-c-text-1: #28323d;
+  --vp-c-text-2: #596572;
+  --vp-c-text-3: #697481;
+  --vp-c-divider: rgba(75, 88, 105, 0.16);
+}
+
+.product-docs.bangumi-docs {
+  --doc-accent: #a43d67;
+  --doc-accent-hover: #822b52;
+  --doc-accent-soft: rgba(192, 76, 122, 0.09);
+  --doc-glow: rgba(166, 135, 224, 0.1);
+  --vp-c-bg: #f9f3f7;
+  --vp-c-bg-alt: #f0e7ef;
+  --vp-c-bg-elv: #fffafd;
+  --vp-c-bg-soft: #f4ebf2;
+  --vp-c-text-1: #382d40;
+  --vp-c-text-2: #6e5d79;
+  --vp-c-text-3: #806e8b;
+  --vp-c-divider: rgba(122, 88, 139, 0.16);
+}
+
+.dark .product-docs.teyvat-docs {
+  --doc-accent: #ddbd85;
+  --doc-accent-hover: #f1dfbd;
+  --doc-accent-soft: rgba(221, 189, 133, 0.1);
+  --doc-glow: rgba(102, 137, 173, 0.1);
+  --vp-c-bg: #080c12;
+  --vp-c-bg-alt: #0d141c;
+  --vp-c-bg-elv: #111923;
+  --vp-c-bg-soft: #17212c;
+  --vp-c-text-1: #f5f1e9;
+  --vp-c-text-2: #bac3cf;
+  --vp-c-text-3: #919ba9;
+  --vp-c-divider: rgba(221, 230, 242, 0.12);
+}
+
+.dark .product-docs.bangumi-docs {
+  --doc-accent: #f2a3bc;
+  --doc-accent-hover: #f9d0de;
+  --doc-accent-soft: rgba(242, 163, 188, 0.1);
+  --doc-glow: rgba(166, 135, 224, 0.12);
+  --vp-c-bg: #100d18;
+  --vp-c-bg-alt: #171220;
+  --vp-c-bg-elv: #1c1626;
+  --vp-c-bg-soft: #261d32;
+  --vp-c-text-1: #f6eff5;
+  --vp-c-text-2: #d5c8dd;
+  --vp-c-text-3: #9a8fa8;
+  --vp-c-divider: rgba(232, 214, 239, 0.16);
+}
+
+.product-docs {
+  --doc-content-width: 688px;
+  --vp-c-brand-1: var(--doc-accent);
+  --vp-c-brand-2: var(--doc-accent-hover);
+  --vp-c-brand-3: var(--doc-accent);
+  --vp-c-brand-soft: var(--doc-accent-soft);
+  --vp-c-border: var(--vp-c-divider);
+  --vp-c-gutter: var(--vp-c-divider);
+  --vp-c-default-soft: var(--doc-accent-soft);
+  --vp-c-tip-1: var(--doc-accent);
+  --vp-c-tip-2: var(--doc-accent-hover);
+  --vp-c-tip-3: var(--doc-accent);
+  --vp-c-tip-soft: var(--doc-accent-soft);
+  --vp-c-note-1: var(--doc-accent);
+  --vp-c-note-2: var(--doc-accent-hover);
+  --vp-c-note-3: var(--doc-accent);
+  --vp-c-note-soft: var(--doc-accent-soft);
+  --vp-code-color: var(--doc-accent);
+  --vp-code-bg: var(--doc-accent-soft);
+  --vp-code-link-color: var(--doc-accent);
+  --vp-code-link-hover-color: var(--doc-accent-hover);
+  --vp-code-block-bg: var(--vp-c-bg-alt);
+  --vp-code-block-color: var(--vp-c-text-1);
+  --vp-code-block-divider-color: var(--vp-c-divider);
+  --vp-code-line-highlight-color: var(--doc-accent-soft);
+  --vp-code-line-number-color: var(--vp-c-text-3);
+  --vp-code-lang-color: var(--vp-c-text-3);
+  --vp-code-copy-code-bg: var(--vp-c-bg-soft);
+  --vp-code-copy-code-border-color: var(--vp-c-divider);
+  --vp-code-copy-code-hover-bg: var(--vp-c-bg-elv);
+  --vp-code-copy-code-hover-border-color: var(--doc-accent);
+  --vp-code-copy-code-active-text: var(--vp-c-text-1);
+  --vp-code-tab-bg: var(--vp-c-bg-alt);
+  --vp-code-tab-divider: var(--vp-c-divider);
+  --vp-code-tab-text-color: var(--vp-c-text-2);
+  --vp-code-tab-hover-text-color: var(--vp-c-text-1);
+  --vp-code-tab-active-text-color: var(--doc-accent);
+  --vp-code-tab-active-bar-color: var(--doc-accent);
+  --vp-custom-block-info-bg: var(--vp-c-bg-soft);
+  --vp-custom-block-info-text: var(--vp-c-text-1);
+  --vp-custom-block-info-code-bg: var(--doc-accent-soft);
+  --vp-custom-block-note-bg: var(--doc-accent-soft);
+  --vp-custom-block-note-text: var(--vp-c-text-1);
+  --vp-custom-block-note-code-bg: var(--doc-accent-soft);
+  --vp-custom-block-tip-bg: var(--doc-accent-soft);
+  --vp-custom-block-tip-text: var(--vp-c-text-1);
+  --vp-custom-block-tip-code-bg: var(--doc-accent-soft);
+  --vp-custom-block-details-bg: var(--vp-c-bg-soft);
+  --vp-custom-block-details-text: var(--vp-c-text-1);
+  --vp-custom-block-details-code-bg: var(--doc-accent-soft);
+  --vp-nav-bg-color: var(--vp-c-bg);
+  --vp-nav-screen-bg-color: var(--vp-c-bg);
+  --vp-local-nav-bg-color: var(--vp-c-bg);
+  --vp-sidebar-bg-color: var(--vp-c-bg-alt);
+  --vp-input-switch-bg-color: var(--doc-accent-soft);
+  --vp-font-family-base: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+  color: var(--vp-c-text-1);
+  background:
+    radial-gradient(
+      ellipse at 15% 0,
+      var(--doc-accent-soft),
+      transparent 36rem
+    ),
+    radial-gradient(ellipse at 100% 36rem, var(--doc-glow), transparent 40rem),
+    var(--vp-c-bg);
+  background-attachment: fixed;
+  font-family: var(--vp-font-family-base);
+}
+
+.product-docs .VPNavBar {
+  background: color-mix(in srgb, var(--vp-c-bg) 88%, transparent);
+  backdrop-filter: blur(16px);
+}
+
+.product-docs .VPDoc .content-container {
+  max-width: var(--doc-content-width);
+  padding: 32px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 18px;
+  background: color-mix(in srgb, var(--vp-c-bg-elv) 88%, transparent);
+  box-shadow: 0 20px 64px rgba(0, 0, 0, 0.06);
+}
+
+.product-doc-header {
+  margin-bottom: 28px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+
+.product-doc-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--vp-c-text-1);
+}
+
+.product-doc-brand img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+
+.product-doc-brand small {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--doc-accent);
+  font-size: 10px;
+  line-height: 1.5;
+  letter-spacing: 0.16em;
+}
+
+.product-doc-brand strong {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.product-doc-home {
+  margin-left: auto;
+  color: var(--vp-c-text-3);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.product-doc-brand:hover .product-doc-home {
+  color: var(--doc-accent);
+}
+
+.product-doc-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.product-doc-links a {
+  padding: 5px 12px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 999px;
+  color: var(--vp-c-text-2);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.product-doc-links a:hover,
+.product-doc-links a[aria-current="page"] {
+  border-color: color-mix(in srgb, var(--doc-accent) 36%, transparent);
+  color: var(--doc-accent);
+  background: var(--doc-accent-soft);
+}
+
+.product-docs a:focus-visible,
+.product-docs button:focus-visible,
+.product-docs summary:focus-visible {
+  outline: 2px solid var(--doc-accent);
+  outline-offset: 4px;
+}
+
+.product-docs .vp-doc {
+  color: var(--vp-c-text-2);
+  overflow-wrap: anywhere;
+}
+
+.product-docs .vp-doc :is(h1, h2, h3, h4, h5, h6, strong) {
+  color: var(--vp-c-text-1);
+}
+
+.product-docs .vp-doc h1 {
+  margin: 28px 0 24px;
+  font-size: clamp(28px, 3vw, 36px);
+  line-height: 1.35;
+  letter-spacing: -0.025em;
+}
+
+.product-docs .vp-doc h2 {
+  margin-top: 40px;
+  font-size: 23px;
+  line-height: 1.55;
+}
+
+.product-docs .vp-doc h2 a:not(.header-anchor) {
+  text-decoration: none;
+}
+
+.product-docs .vp-doc :is(p, li) {
+  line-height: 1.9;
+}
+
+.product-docs .vp-doc li::marker {
+  color: var(--doc-accent);
+}
+
+.product-docs .vp-doc a {
+  text-decoration-color: color-mix(in srgb, var(--doc-accent) 40%, transparent);
+  text-underline-offset: 4px;
+}
+
+.product-docs .vp-doc blockquote {
+  margin: 24px 0;
+  padding: 14px 18px;
+  border-left: 3px solid var(--doc-accent);
+  border-radius: 0 10px 10px 0;
+  color: var(--vp-c-text-2);
+  background: var(--doc-accent-soft);
+}
+
+.product-docs .vp-doc blockquote > p + p {
+  margin-top: 8px;
+}
+
+/* Keep generated metadata quieter than the document itself. */
+.product-docs .vp-doc blockquote:has(a[href*="MuCli#Frontmatter"]) {
+  margin-top: 0;
+  border-left-color: var(--vp-c-divider);
+  color: var(--vp-c-text-3);
+  background: var(--vp-c-bg-alt);
+}
+
+.product-docs .vp-doc blockquote:has(a[href*="MuCli#Frontmatter"]) p {
+  font-size: 12px;
+}
+
+.product-docs .vp-doc :not(pre) > code {
+  border: 1px solid color-mix(in srgb, var(--doc-accent) 14%, transparent);
+  border-radius: 5px;
+  padding: 2px 5px;
+  overflow-wrap: anywhere;
+}
+
+.product-docs .vp-doc div[class*="language-"] {
+  margin: 24px 0;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+}
+
+.product-docs .vp-doc kbd {
+  display: inline-block;
+  min-width: 24px;
+  padding: 0 6px;
+  border: 1px solid var(--vp-c-divider);
+  border-bottom-width: 2px;
+  border-radius: 5px;
+  color: var(--vp-c-text-1);
+  background: var(--vp-c-bg-soft);
+  font-family: var(--vp-font-family-mono);
+  font-size: 12px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.product-docs .vp-doc table {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 10px;
+}
+
+.product-docs .vp-doc th {
+  color: var(--doc-accent);
+  background: var(--doc-accent-soft);
+}
+
+.product-docs .vp-doc :is(th, td) {
+  padding: 10px 16px;
+  line-height: 1.8;
+}
+
+.product-docs .vp-doc img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.product-docs .vp-doc .custom-block {
+  border-radius: 10px;
+}
+
+.product-docs .VPDocAsideOutline {
+  padding: 16px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--vp-c-bg-elv) 80%, transparent);
+}
+
+@media (min-width: 1280px) {
+  .product-docs .VPDoc:not(.has-sidebar) > .container {
+    position: relative;
+    display: block;
+  }
+
+  .product-docs .VPDoc:not(.has-sidebar) > .container > .content {
+    margin-inline: auto;
+  }
+
+  .product-docs .VPDoc:not(.has-sidebar) > .container > .aside {
+    position: absolute;
+    top: 0;
+    left: calc(50% + var(--doc-content-width) / 2 + 32px);
+    width: 224px;
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .product-docs .VPDoc {
+    padding: 24px 16px 64px;
+  }
+
+  .product-docs .VPDoc .content-container {
+    padding: 24px 20px;
+    border-radius: 14px;
+  }
+
+  .product-doc-brand {
+    flex-wrap: wrap;
+  }
+
+  .product-doc-home {
+    font-size: 11px;
+  }
+
+  .product-docs .vp-doc h2 {
+    font-size: 20px;
+  }
+
+  .product-docs .vp-doc :is(ul, ol) {
+    padding-left: 1.1rem;
+  }
+
+  .product-docs .vp-doc blockquote {
+    padding: 12px 14px;
+  }
+}
