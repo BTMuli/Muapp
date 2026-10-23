@@ -13,6 +13,7 @@ export const urls = {
   importHutao: "/docs/TeyvatGuide/import-hutao-db.html",
   privacy: "/docs/TeyvatGuide/privacy.html",
   project: "https://github.com/BTMuli/TeyvatGuide",
+  qqGroup: "https://qm.qq.com/q/hUxIfSWluo",
 };
 
 // key 对应 public/teyvat-guide/screenshots/ 下的同名 WebP 文件。
@@ -456,10 +457,13 @@ export const teyvatGuideContent: ShowcaseContent = {
     linkLabel: "返回 MuApp 首页",
   },
   header: {
-    navigationLabel: "文档与下载",
+    navigationLabel: "文档、交流与下载",
     pauseLabel: "暂停轮播",
     resumeLabel: "继续轮播",
-    links: [{ label: "更新日志", href: "/docs/TeyvatGuide/changelogs.html" }],
+    links: [
+      { label: "更新日志", href: "/docs/TeyvatGuide/changelogs.html" },
+      { label: "QQ 交流群", href: urls.qqGroup, external: true },
+    ],
     download: {
       label: "下载应用",
       href: "https://apps.microsoft.com/store/detail/9NLBNNNBNSJN",
@@ -529,7 +533,7 @@ export const teyvatGuideContent: ShowcaseContent = {
         external: true,
       },
     ],
-    documentNavigationLabel: "使用文档",
+    documentNavigationLabel: "文档与交流",
     documentLinks: [
       { label: "查看更新日志", href: "/docs/TeyvatGuide/changelogs.html" },
       { label: "从胡桃导入", href: "/docs/TeyvatGuide/import-hutao-db.html" },
@@ -539,6 +543,7 @@ export const teyvatGuideContent: ShowcaseContent = {
         href: "https://github.com/BTMuli/TeyvatGuide",
         external: true,
       },
+      { label: "QQ 交流群", href: urls.qqGroup, external: true },
     ],
     fineprint: "Windows · macOS",
     backToTopLabel: "回到顶部 ↑",

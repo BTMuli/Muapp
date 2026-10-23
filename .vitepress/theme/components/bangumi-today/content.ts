@@ -10,6 +10,7 @@ export const urls = {
   changelogs: "/docs/BangumiToday/changelogs.html",
   privacy: "/docs/BangumiToday/privacy.html",
   project: "https://github.com/BTMuli/BangumiToday",
+  qqGroup: "https://qm.qq.com/q/ZEh5guBP66",
 };
 
 const screenshotLabels = {
@@ -339,10 +340,13 @@ export const bangumiTodayContent: ShowcaseContent = {
     linkLabel: "返回 MuApp 首页",
   },
   header: {
-    navigationLabel: "文档与下载",
+    navigationLabel: "文档、交流与下载",
     pauseLabel: "暂停轮播",
     resumeLabel: "继续轮播",
-    links: [{ label: "更新日志", href: urls.changelogs }],
+    links: [
+      { label: "更新日志", href: urls.changelogs },
+      { label: "QQ 交流群", href: urls.qqGroup, external: true },
+    ],
     download: { label: "下载应用", href: urls.store, external: true },
   },
   intro: {
@@ -401,11 +405,12 @@ export const bangumiTodayContent: ShowcaseContent = {
       },
       { label: "GitHub Releases", href: urls.releases, external: true },
     ],
-    documentNavigationLabel: "项目与文档",
+    documentNavigationLabel: "项目、文档与交流",
     documentLinks: [
       { label: "查看更新日志", href: urls.changelogs },
       { label: "隐私政策", href: urls.privacy },
       { label: "项目源码", href: urls.project, external: true },
+      { label: "QQ 交流群", href: urls.qqGroup, external: true },
     ],
     fineprint: "项目仍在开发中 · BangumiToday by BTMuli",
     backToTopLabel: "回到顶部 ↑",
