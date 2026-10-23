@@ -14,6 +14,8 @@ export const urls = {
 
 const screenshotLabels = {
   calendar: "每日放送与番剧卡片",
+  "calendar-popular": "按月筛选近期热度榜",
+  "calendar-ranking": "按月筛选综合排名榜",
   "calendar-rss-anibt": "首页 AniBT RSS 搜索与订阅",
   "calendar-rss-mikan": "首页 Mikan 字幕组与资源预览",
   search: "关键词搜索与类型筛选",
@@ -73,19 +75,26 @@ function shots(...names: (keyof typeof screenshotLabels)[]) {
 const features: ShowcaseFeature[] = [
   {
     id: "calendar",
-    label: "今日放送",
-    en: "ON AIR TODAY",
+    label: "放送与榜单",
+    en: "ON AIR & TRENDING",
     accent: "#f2a3bc",
-    title: ["今天的期待，", "准时登场。"],
+    title: ["今天追什么，", "从这里开始。"],
     description:
-      "按星期浏览 Bangumi 每日放送，查看当季番剧的开播时间、评分与收藏热度。想追的故事，从今天的日历开始。",
+      "按星期浏览 Bangumi 每日放送，查看开播时间、放送集数、评分与收藏热度。切换近期热度榜或综合排名榜，按年份和月份筛选作品，从榜单发现下一部想追的故事。",
     bullets: [
-      "按星期切换放送列表",
-      "开播时间、评分与收藏热度一起查看",
+      "按星期切换放送列表，查看时间与放送集数",
+      "近期热度与综合排名双榜单，按年份和月份筛选",
+      "评分、评价人数与综合排名一览",
       "从番剧卡片搜索 AniBT 与 Mikan RSS",
       "选择整部番剧或字幕组订阅，展开预览资源",
     ],
-    images: shots("calendar", "calendar-rss-anibt", "calendar-rss-mikan"),
+    images: shots(
+      "calendar",
+      "calendar-popular",
+      "calendar-ranking",
+      "calendar-rss-anibt",
+      "calendar-rss-mikan",
+    ),
   },
   {
     id: "discovery",
@@ -279,7 +288,7 @@ const boards: FeatureBoardPage[] = [
     title: "从发现，到每一集。",
     detail: "发现 · 收藏 · 订阅 · 观看",
     items: [
-      { label: "放送日历" },
+      { label: "日历与榜单" },
       { label: "条目搜索" },
       { label: "条目详情" },
       { label: "收藏同步" },
@@ -343,7 +352,7 @@ export const bangumiTodayContent: ShowcaseContent = {
     eyebrow: "BANGUMITODAY · 桌面追番日常",
     title: ["今天，", "也有好故事。"],
     description: [
-      "放送日历、收藏进度、订阅下载与视频播放。",
+      "放送日历与榜单、收藏进度、订阅下载与视频播放。",
       "让每一集的期待，在桌面上继续。",
     ],
     actions: [
@@ -364,9 +373,9 @@ export const bangumiTodayContent: ShowcaseContent = {
     en: "ALL ABOUT YOUR ANIME",
     title: ["追番的日常，", "都在这里。"],
     description:
-      "连接 Bangumi 的作品与收藏数据，汇集 RSS 更新，关联本地目录，再用内置播放器继续观看。从发现一部番剧，到整理和播放每一集，在一个桌面应用中完成。",
+      "从放送日历、近期热度与综合排名榜发现作品，连接 Bangumi 收藏，汇集 RSS 更新，关联本地目录，再用内置播放器继续观看。从发现一部番剧，到整理和播放每一集，在一个桌面应用中完成。",
     bullets: [
-      "Bangumi 作品、收藏与进度管理",
+      "放送日历、双榜单与 Bangumi 收藏进度",
       "Mikan、Comicat 与 AniBT RSS 聚合",
       "内置下载、视频播放与可选超分",
     ],

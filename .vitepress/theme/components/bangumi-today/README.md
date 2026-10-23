@@ -4,9 +4,9 @@
 
 - `urls` 集中维护商店、GitHub、更新日志与隐私政策地址。
 - `intro`、`overview`、`features`、`outro` 对应首屏、总览、功能展示和下载区。功能数组的顺序同时决定侧边导航与页码。
-- 功能按当前 Windows 发版的现有实现介绍，涵盖日历、搜索与筛选、条目详情、收藏进度、BMF 与 RSS、下载、播放、视频超分和设置。
-- 现有 48 张截图覆盖全部 9 个功能区，素材来自已安装 BangumiToday 的真实窗口。文件与采集说明见 `public/bangumi-today/README.md`。
-- 02「今日放送」保留 `calendar` 总览，追加 `calendar-rss-anibt`、`calendar-rss-mikan`，展示从首页卡片搜索 RSS、选择番剧或字幕组订阅及预览资源。
+- 功能按当前 Windows 发版的现有实现介绍，涵盖日历与榜单、搜索与筛选、条目详情、收藏进度、BMF 与 RSS、下载、播放、视频超分和设置。
+- 现有 50 张截图覆盖全部 9 个功能区，素材来自已安装 BangumiToday 的真实窗口。文件与采集说明见 `public/bangumi-today/README.md`。
+- 02「放送与榜单」使用 2026-10-24 用户提供的三张原图替换 `calendar`，新增 `calendar-popular`、`calendar-ranking`；随后保留 `calendar-rss-anibt`、`calendar-rss-mikan`。依次展示每日放送、按年月筛选的近期热度榜、综合排名榜，以及从首页卡片搜索 RSS、选择番剧或字幕组订阅与预览资源。首屏、功能总览与页面描述同步介绍榜单。
 - 搜索区使用 `search` 与 `search-tag` 展示关键词、类型和标签筛选；条目详情紧随其后，使用八张 `details-*` 图片，按下载与订阅、简介、详细信息、评分分布、角色、制作人员、关联条目、吐槽的顺序轮播。
 - 05「收藏与进度」使用 `collection`、`collection-sync`、`collection-status`、`episodes`、`episode-details`，依次展示收藏列表、收藏同步进度、收藏状态管理、剧集观看进度和单集资料与吐槽。
 - 06「BMF 与 RSS」合并原 BMF 工作台与 RSS 资源区，保留 `workspace` 区块 ID，依次使用 `workspace`、`workspace-files`、`rss-anibt`、`rss-mikan`、`rss-comicat` 展示订阅资源、本地文件与三个资源站点。
