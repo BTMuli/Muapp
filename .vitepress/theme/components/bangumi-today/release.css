@@ -1,0 +1,23 @@
+/* 发布页沿用完整功能页的全屏展示，宽屏图文使用可用的全部宽度。 */
+.showcase-home.bangumi-home.bangumi-release .layout,
+.showcase-home.bangumi-home.bangumi-release .overview-layout {
+  width: 100%;
+  max-width: none;
+}
+
+.showcase-home.bangumi-home.bangumi-release .intro-content {
+  width: min(1100px, 100%);
+}
+
+.showcase-home.bangumi-home.bangumi-release .intro::before {
+  background:
+    radial-gradient(ellipse at 50% 25%, #f2a3bc1c, transparent 60%),
+    radial-gradient(ellipse at 90% 80%, #93c6df12, transparent 50%),
+    linear-gradient(150deg, var(--bg), var(--intro-end));
+}
+
+@media (min-width: 1440px) {
+  .showcase-home.bangumi-home.bangumi-release .feature-wide .layout {
+    grid-template-columns: minmax(0, 0.64fr) minmax(0, 1.56fr);
+  }
+}

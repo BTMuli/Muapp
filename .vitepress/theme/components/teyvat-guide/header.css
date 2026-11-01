@@ -1,0 +1,125 @@
+.showcase-home:is(.teyvat-home, .bangumi-home) header.showcase-header {
+  flex-wrap: nowrap;
+}
+
+.showcase-home:is(.teyvat-home, .bangumi-home) header .brand > span {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+}
+
+.showcase-home:is(.teyvat-home, .bangumi-home) header .brand strong {
+  display: block;
+  line-height: 1.25;
+}
+
+.showcase-home:is(.teyvat-home, .bangumi-home) header .brand small {
+  margin-top: 0;
+  line-height: 1.2;
+}
+
+.showcase-home:is(.teyvat-home, .bangumi-home) header .header-links {
+  flex: 1;
+  flex-wrap: nowrap;
+  min-width: 0;
+  width: auto;
+  white-space: nowrap;
+}
+
+.showcase-home .header-links > * {
+  flex-shrink: 0;
+}
+
+.showcase-home:is(.teyvat-home, .bangumi-home) header .header-measure {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: max-content;
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.showcase-home .header-overflow {
+  position: relative;
+}
+
+.showcase-home .header-overflow > summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  list-style: none;
+  cursor: pointer;
+}
+
+.showcase-home .header-overflow > summary::-webkit-details-marker {
+  display: none;
+}
+
+.showcase-home .header-overflow > summary:hover,
+.showcase-home .header-overflow[open] > summary {
+  color: var(--brand-soft);
+  background: color-mix(in srgb, var(--brand-color) 10%, transparent);
+}
+
+.showcase-home .header-overflow > summary:focus-visible {
+  outline: 2px solid var(--brand-color);
+  outline-offset: 4px;
+}
+
+.showcase-home .header-overflow-panel {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  display: grid;
+  min-width: 180px;
+  max-height: calc(100svh - 110px);
+  overflow-y: auto;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel-strong);
+  box-shadow: var(--shadow);
+}
+
+.showcase-home .header-overflow-panel > a,
+.showcase-home .header-overflow-panel > button.motion-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  color: var(--ink);
+  text-align: left;
+  font-size: 13px;
+}
+
+.showcase-home .header-overflow-panel > :hover {
+  background: color-mix(in srgb, var(--brand-color) 10%, transparent);
+}
+
+@media (max-width: 560px) {
+  .showcase-home:is(.teyvat-home, .bangumi-home):has(.showcase-header) {
+    --showcase-header-height: 72px;
+  }
+
+  .showcase-home:is(.teyvat-home, .bangumi-home) header .header-links {
+    justify-content: flex-end;
+  }
+
+  .showcase-home:is(.teyvat-home, .bangumi-home) .screen {
+    padding-top: 100px;
+  }
+}
+
+@media (max-width: 380px) {
+  .showcase-home:is(.teyvat-home, .bangumi-home) header .brand > span {
+    display: none;
+  }
+}

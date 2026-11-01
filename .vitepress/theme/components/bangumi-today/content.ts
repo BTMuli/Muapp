@@ -8,6 +8,8 @@ export const urls = {
   store: "https://apps.microsoft.com/detail/9phwnbm93jzn?mode=direct",
   releases: "https://github.com/BTMuli/BangumiToday/releases",
   changelogs: "/docs/BangumiToday/changelogs.html",
+  latest: "/docs/BangumiToday/index.html",
+  guide: "/docs/BangumiToday/guide.html",
   privacy: "/docs/BangumiToday/privacy.html",
   project: "https://github.com/BTMuli/BangumiToday",
   qqGroup: "https://qm.qq.com/q/ZEh5guBP66",
@@ -20,7 +22,8 @@ const screenshotLabels = {
   "calendar-rss-anibt": "首页 AniBT RSS 搜索与订阅",
   "calendar-rss-mikan": "首页 Mikan 字幕组与资源预览",
   search: "关键词搜索与类型筛选",
-  "search-tag": "标签筛选与搜索结果",
+  "search-tag": "热门标签与多标签筛选",
+  "search-filters": "日期、季度、评分与排名筛选",
   "details-subscriptions": "下载与订阅",
   "details-summary": "作品简介",
   "details-info": "详细信息",
@@ -39,11 +42,13 @@ const screenshotLabels = {
   "rss-anibt": "AniBT 资源元数据与筛选",
   "rss-mikan": "Mikan 站点更新与个人订阅",
   "rss-comicat": "Comicat 发布资源",
-  downloads: "按番剧分组的下载任务",
+  "rss-animegarden": "Anime Garden 资源搜索与筛选",
+  downloads: "下载任务与实时传输曲线",
   "downloads-tasks": "任务进度与完成状态",
   "downloads-info": "任务信息与做种状态",
   "downloads-pieces": "分片完成进度",
   "downloads-peers": "Peer 连接与传输速度",
+  "downloads-trackers": "Tracker 层级与连接状态",
   "downloads-files": "文件列表与下载进度",
   "downloads-engine": "下载引擎与限速设置",
   "downloads-seeding": "做种与 Tracker 设置",
@@ -54,7 +59,7 @@ const screenshotLabels = {
   "playback-audio": "音频设置与播放菜单",
   "playlist-grid": "网格选集与观看标记",
   playlist: "列表选集与文件信息",
-  "playback-history": "播放记录与进度续播",
+  "playback-history": "播放记录搜索、封面与进度续播",
   "upscale-recommendation": "显卡检测与超分档位推荐",
   "upscale-setup": "TensorRT 组件与引擎准备",
   "upscale-performance": "AI 超分性能与配置提示",
@@ -66,7 +71,7 @@ const screenshotLabels = {
   "settings-bangumi": "Bangumi 镜像与账号授权",
 } as const;
 
-function shots(...names: (keyof typeof screenshotLabels)[]) {
+export function shots(...names: (keyof typeof screenshotLabels)[]) {
   return names.map((name) => ({
     src: `/bangumi-today/screenshots/${name}.webp`,
     label: screenshotLabels[name],
@@ -105,14 +110,15 @@ const features: ShowcaseFeature[] = [
     layout: "reverse",
     title: ["下一部好番，", "从这里发现。"],
     description:
-      "用关键词查找作品，结合条目类型、标签与 NSFW 设置缩小范围。结果卡片汇总开播信息、评分与收藏热度，从熟悉的标签发现下一部想看的故事。",
+      "用关键词查找作品，按条目类型浏览热门标签，并组合多个标签筛选。按年份、季度或具体日期缩小范围，再结合评分、排名与排序找到想看的作品。结果卡片汇总开播信息、评分与收藏热度。",
     bullets: [
       "关键词搜索与条目类型筛选",
-      "结合标签缩小搜索范围",
+      "按类型浏览热门标签，支持多标签组合",
+      "年份、季度、日期与评分、排名范围筛选",
       "NSFW 筛选与结果数量提示",
       "评分、收藏热度与开播信息一览",
     ],
-    images: shots("search", "search-tag"),
+    images: shots("search", "search-tag", "search-filters"),
   },
   {
     id: "details",
@@ -169,10 +175,11 @@ const features: ShowcaseFeature[] = [
     accent: "#f0b59f",
     title: ["订阅与文件，", "终于对上了。"],
     description:
-      "在同一处浏览 AniBT、Mikan、Comicat 资源，并用 BMF 工作台为番剧关联多个 RSS 订阅与本地目录。对照订阅内容和本地文件，按需下载或播放；管理刷新方式，按年份、季度、状态与关键词筛选，并调整文件与剧集的匹配规则。",
+      "在同一处浏览 AniBT、Mikan、Comicat 与 Anime Garden 资源，并用 BMF 工作台为番剧关联多个 RSS 订阅与本地目录。封面卡片展示放送信息，对照订阅内容和本地文件，按需下载或播放；按年份、季度、状态与关键词筛选，并调整文件与剧集的匹配规则。",
     bullets: [
       "一个番剧关联多个 RSS 与本地目录",
-      "AniBT、Mikan、Comicat 资源搜索与筛选",
+      "AniBT、Mikan、Comicat 与 Anime Garden 资源浏览",
+      "Anime Garden 按类型、字幕组和关键词筛选",
       "自动或手动刷新，按年份、季度与状态筛选",
       "本地文件与剧集匹配、播放与目录管理",
       "种子下载、Mikan 镜像与个人订阅",
@@ -180,6 +187,7 @@ const features: ShowcaseFeature[] = [
     images: shots(
       "workspace",
       "workspace-files",
+      "rss-animegarden",
       "rss-anibt",
       "rss-mikan",
       "rss-comicat",
@@ -193,12 +201,13 @@ const features: ShowcaseFeature[] = [
     layout: "wide",
     title: ["下载有进度，", "追番有着落。"],
     description:
-      "集中管理 HTTP、magnet 与 torrent 下载，按番剧整理任务。展开查看完成进度与做种状态，在任务详情中了解基本信息、分片完成情况、Peer 连接和文件进度，下载后直接进入播放。",
+      "集中管理 HTTP、magnet 与 torrent 下载，按番剧整理任务，用实时曲线观察全局、番剧与单任务的传输速度。查看累计下载耗时、文件速度、Peer 身份与连接状态，通过 Tracker 节点图了解汇报与关联情况，下载后直接进入播放。",
     bullets: [
-      "手动添加下载、暂停与恢复任务",
-      "按文件选择，查看分片进度与 Peer 传输详情",
-      "Tracker、限速与限量做种设置",
-      "按番剧分组，从已下载文件发起播放",
+      "全局、番剧与任务传输曲线，累计下载耗时",
+      "文件速度、分片进度与 Peer 身份及连接诊断",
+      "Tracker 层级节点图、分页与 Peer 联动",
+      "搜索并修正条目关联，从下载文件发起播放",
+      "网络诊断、代理、限速与限量做种设置",
     ],
     images: shots(
       "downloads",
@@ -206,6 +215,7 @@ const features: ShowcaseFeature[] = [
       "downloads-info",
       "downloads-pieces",
       "downloads-peers",
+      "downloads-trackers",
       "downloads-files",
       "downloads-engine",
       "downloads-seeding",
@@ -219,12 +229,12 @@ const features: ShowcaseFeature[] = [
     layout: "reverse",
     title: ["接着上一次，", "继续好故事。"],
     description:
-      "在独立播放器窗口观看本地视频，从播放记录回到上次的位置。用选集列表切换剧集，调整音轨、字幕与播放速度，也能在关联番剧后手动标记章节看过。",
+      "在独立播放器窗口观看本地视频，按条目封面与关键词查找播放记录，回到上次的位置。用选集列表切换剧集，按目录批量导入多集字幕，并在切集后自动加载；关联番剧后可手动标记章节看过，也可开启播放结束自动标记。",
     bullets: [
       "独立窗口、全屏与快捷键控制",
-      "选集列表、播放记录与进度续播",
-      "音轨切换、外部字幕与记忆倍速",
-      "章节跳转、画面截取与观看状态标记",
+      "选集列表、播放记录搜索与进度续播",
+      "音轨切换、字幕目录批量导入与记忆倍速",
+      "章节跳转、画面截取与可选自动标记看过",
     ],
     images: shots(
       "playback",
@@ -302,7 +312,7 @@ const boards: FeatureBoardPage[] = [
   {
     kicker: "YOUR LOCAL LIBRARY",
     title: "让追番，井井有条。",
-    detail: "Bangumi · Mikan · Comicat · AniBT",
+    detail: "Bangumi · Mikan · Comicat · AniBT · Anime Garden",
     items: [
       { label: "观看进度" },
       { label: "剧集列表" },
@@ -344,6 +354,7 @@ export const bangumiTodayContent: ShowcaseContent = {
     pauseLabel: "暂停轮播",
     resumeLabel: "继续轮播",
     links: [
+      { label: "最新版本", href: urls.latest },
       { label: "更新日志", href: urls.changelogs },
       { label: "QQ 交流群", href: urls.qqGroup, external: true },
     ],
@@ -367,6 +378,7 @@ export const bangumiTodayContent: ShowcaseContent = {
         primary: true,
       },
       { label: "GitHub Releases", href: urls.releases, external: true },
+      { label: "了解最新版本", href: urls.latest },
     ],
     scrollLabel: "向下滑动，开启追番日常",
   },
@@ -380,7 +392,7 @@ export const bangumiTodayContent: ShowcaseContent = {
       "从放送日历、近期热度与综合排名榜发现作品，连接 Bangumi 收藏，汇集 RSS 更新，关联本地目录，再用内置播放器继续观看。从发现一部番剧，到整理和播放每一集，在一个桌面应用中完成。",
     bullets: [
       "放送日历、双榜单与 Bangumi 收藏进度",
-      "Mikan、Comicat 与 AniBT RSS 聚合",
+      "Mikan、Comicat、AniBT RSS 与 Anime Garden 资源",
       "内置下载、视频播放与可选超分",
     ],
     boardLabel: "追番工具箱",
@@ -407,6 +419,7 @@ export const bangumiTodayContent: ShowcaseContent = {
     ],
     documentNavigationLabel: "项目、文档与交流",
     documentLinks: [
+      { label: "最新版本说明", href: urls.latest },
       { label: "查看更新日志", href: urls.changelogs },
       { label: "隐私政策", href: urls.privacy },
       { label: "项目源码", href: urls.project, external: true },

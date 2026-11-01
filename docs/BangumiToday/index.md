@@ -1,7 +1,7 @@
 ---
 layout: false
-title: BangumiToday
-description: BangumiToday 桌面追番应用，提供放送日历与按年月筛选的近期热度、综合排名榜，连接 Bangumi 收藏，聚合 Mikan、Comicat 和 AniBT RSS，管理订阅、本地番剧与下载。
+title: BangumiToday v1.3.0
+description: BangumiToday v1.3.0 全新体验：热门标签与条件搜索、Anime Garden 资源、BMF 工作台、下载传输曲线、连接诊断、播放记录搜索与字幕批量导入。
 head:
   - - meta
     - name: theme-color
@@ -9,7 +9,7 @@ head:
 ---
 
 <script setup>
-import BangumiTodayHome from '../../.vitepress/theme/components/BangumiTodayHome.vue'
+import BangumiTodayRelease from '../../.vitepress/theme/components/BangumiTodayRelease.vue'
 </script>
 
-<BangumiTodayHome />
+<BangumiTodayRelease />

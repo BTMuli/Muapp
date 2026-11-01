@@ -30,6 +30,8 @@ const product = computed(() => {
       name: "BangumiToday",
       theme: "bangumi-docs",
       links: [
+        { label: "最新版本", file: "index" },
+        { label: "完整功能", file: "guide" },
         { label: "更新日志", file: "changelogs" },
         { label: "隐私政策", file: "privacy" },
       ],
