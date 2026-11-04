@@ -78,15 +78,4 @@ Update: 2026-11-04
 
 ## 旧版本更新日志
 
-- [0.12.x](./legacy/CHANGELOG-v0.12.x.md)
-- [0.11.x](./legacy/CHANGELOG-v0.11.x.md)
-- [0.10.x](./legacy/CHANGELOG-v0.10.x.md)
-- [0.9.x](./legacy/CHANGELOG-v0.9.x.md)
-- [0.8.x](./legacy/CHANGELOG-v0.8.x.md)
-- [0.7.x](./legacy/CHANGELOG-v0.7.x.md)
-- [0.6.x](./legacy/CHANGELOG-v0.6.x.md)
-- [0.5.x](./legacy/CHANGELOG-v0.5.x.md)
-- [0.4.x](./legacy/CHANGELOG-v0.4.x.md)
-- [0.3.x](./legacy/CHANGELOG-v0.3.x.md)
-- [0.2.x](./legacy/CHANGELOG-v0.2.x.md)
-- [0.1.x](./legacy/CHANGELOG-v0.1.x.md)
+历史版本可通过页面顶部的版本切换查看：从 `0.12.x` 到 `0.1.x`。

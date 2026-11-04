@@ -1,12 +1,18 @@
 # Teyvat Guide 主页维护
 
-页面入口是上一级的 `TeyvatGuideHome.vue`，通过共用的 `ShowcaseHome.vue` 组合区块和连接导航。BangumiToday 主页也复用这些展示组件；产品内容与配色分别维护。日常调整内容优先修改本目录的 [content.ts](./content.ts)。
+Teyvat Guide 首页 `docs/TeyvatGuide/index.md` 展示最新版本，入口组件为 `../TeyvatGuideRelease.vue`，版本内容在 `release.ts`。完整功能展示移至 `docs/TeyvatGuide/guide.md`，入口组件为 `../TeyvatGuideHome.vue`，内容在 `content.ts`。两页共用 `ShowcaseHome.vue`、本目录展示组件与 `theme.css`；发布页另加 `release.css`。
 
-Teyvat Guide 专属配色在 `theme.css`，由 `TeyvatGuideHome.vue` 引入，并限定在 `.showcase-home.teyvat-home` 内。首屏排版、截图、功能卡片、导航和响应式布局与 BangumiToday 共用上一级的 `showcase-polish.css`，通过产品变量分别控制配色；`style.css` 保留两页共用的基础样式。
+- `urls` 集中维护商店、GitHub、最新版本说明、完整功能、更新日志、胡桃导入与隐私政策地址。
+- `intro`、`overview`、`features`、`outro` 对应首屏、总览、功能展示和下载区。功能数组的顺序同时决定侧边导航与页码。
+- 完整功能页按当前发版能力介绍首页、社区、养成、祈愿、成就、战绩、图鉴、背包、脚本与设置；文案不写死版本号。
+- 最新版本首页复用功能页的首屏、动态总览、全屏图文、截图轮播、缩略图和章节导航。`release.css` 仅维护发布页的全宽图文布局与首屏背景。
+- 发布新版本时同步更新 `release.ts`、应用 `CHANGELOG.md` 和站点 `changelogs.md`；截图放到 `public/teyvat-guide/screenshots/`，优先使用 `release-*.webp` 命名。
+- 若版本新增上传、账号凭据外发、第三方服务或本机隐私显示能力，同步修订 `docs/TeyvatGuide/privacy.md`，并检查 `content.ts` 完整功能文案是否仍准确。
+- `urls.latest` 指向现有首页，`urls.guide` 指向完整功能展示；MuApp 根页保持原有产品入口。
 
 ## 修改文案和链接
 
-`teyvatGuideContent` 中的字段与页面对应：
+`teyvatGuideContent` / `teyvatGuideRelease` 中的字段与页面对应：
 
 | 字段                 | 用途                                   |
 | -------------------- | -------------------------------------- |
@@ -27,40 +33,13 @@ Teyvat Guide 专属配色在 `theme.css`，由 `TeyvatGuideHome.vue` 引入，�
 
 ## 增删或排序功能
 
-直接修改 `features` 数组。右侧导航、当前页码、总页数和键盘翻页会自动跟随，无需另外维护导航列表。
-
-新增区块时可以参考现有条目：
-
-```ts
-{
-  id: "new-feature",
-  label: "新功能",
-  en: "NEW FEATURE",
-  accent: "#d9ba81",
-  layout: "default",
-  title: ["功能标题，", "补充说明。"],
-  description: "这里介绍实际功能。",
-  bullets: ["功能要点一", "功能要点二"],
-  images: [
-    {
-      src: "/teyvat-guide/screenshots/new-feature.webp",
-      label: "新功能界面",
-    },
-  ],
-}
-```
+直接修改对应文件的 `features` 数组。右侧导航、当前页码、总页数和键盘翻页会自动跟随。
 
 ## 更新截图和图标
 
-截图放在 `public/teyvat-guide/screenshots/`。WebP 截图使用 `screenshotLabels` 中的 key 对应同名文件，再通过 `shots("settings", "game")` 选择画面。首页、养成计划、祈愿记录、成就管理和原神战绩区块直接在 `images` 中配置用户提供的 PNG 原图及标题；`cultivationOverview` 由养成计划与背包区块共用。新增截图时可以扩展映射，也可以像上面的示例一样直接填写 `images`。
-
-图标放在 `public/teyvat-guide/icons/`，在分类卡片的 `items` 中填写 `icon` 路径和 `label`。
-
-建议保持截图完整比例，加入站点前遮挡 UID、邮箱、设备标识和用户目录。素材来源说明见 `public/teyvat-guide/README.md`。
+截图放在 `public/teyvat-guide/screenshots/`。完整功能页继续使用现有 WebP / PNG 配置；最新版本页优先使用 `release-*.webp`。建议保持截图完整比例，加入站点前遮挡 UID、邮箱、设备标识和用户目录。素材来源说明见 `public/teyvat-guide/README.md`。
 
 ## 修改结构或交互
-
-多图功能区的缩略图使用单行横向滚动，随自动轮播和手动选择露出当前项；大图右下角的圆点标识当前画面，也可点击切换。悬停、键盘聚焦、顶部暂停及减少动态效果设置仍会暂停自动轮播。此行为由两页共用的 `ShotGallery.vue` 和 `../showcase-polish.css` 维护。
 
 | 文件                       | 职责                                                                             |
 | -------------------------- | -------------------------------------------------------------------------------- |
@@ -79,5 +58,6 @@ Teyvat Guide 专属配色在 `theme.css`，由 `TeyvatGuideHome.vue` 引入，�
 | `style.css`                | 共用展示样式和响应式布局，限定在 `.showcase-home` 内；默认使用 Teyvat Guide 配色 |
 | `../showcase-polish.css`   | 两页共用的首屏层级、留白、卡片、截图与响应式导航                                 |
 | `theme.css`                | Teyvat Guide 专属配色变量                                                        |
+| `release.css`              | 最新版本页全宽布局与首屏背景                                                     |
 
 调整内容后可用 `pnpm dev` 预览，用 `pnpm build` 检查静态构建。

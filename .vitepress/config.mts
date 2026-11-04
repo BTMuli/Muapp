@@ -17,13 +17,21 @@ export default defineConfig({
       {
         text: "TeyvatGuide",
         items: [
-          { text: "Guide", link: "/docs/TeyvatGuide/index" },
+          { text: "最新版本", link: "/docs/TeyvatGuide/index" },
+          { text: "完整功能", link: "/docs/TeyvatGuide/guide" },
           { text: "CHANGELOG", link: "/docs/TeyvatGuide/changelogs.md" },
           { text: "Privacy", link: "/docs/TeyvatGuide/privacy.md" },
         ],
       },
       { text: "ShufflePlay", link: "/docs/ShufflePlay/index" },
-      { text: "BangumiToday", link: "/docs/BangumiToday/index" },
+      {
+        text: "BangumiToday",
+        items: [
+          { text: "最新版本", link: "/docs/BangumiToday/index" },
+          { text: "完整功能", link: "/docs/BangumiToday/guide" },
+          { text: "CHANGELOG", link: "/docs/BangumiToday/changelogs.md" },
+        ],
+      },
     ],
 
     // sidebar: [

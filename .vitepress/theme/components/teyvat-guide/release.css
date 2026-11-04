@@ -1,0 +1,23 @@
+/* 发布页沿用完整功能页的全屏展示，宽屏图文使用可用的全部宽度。 */
+.showcase-home.teyvat-home.teyvat-release .layout,
+.showcase-home.teyvat-home.teyvat-release .overview-layout {
+  width: 100%;
+  max-width: none;
+}
+
+.showcase-home.teyvat-home.teyvat-release .intro-content {
+  width: min(1100px, 100%);
+}
+
+.showcase-home.teyvat-home.teyvat-release .intro::before {
+  background:
+    radial-gradient(ellipse at 50% 25%, #d9ba811c, transparent 60%),
+    radial-gradient(ellipse at 90% 80%, #9dbbd412, transparent 50%),
+    linear-gradient(150deg, var(--bg), var(--intro-end));
+}
+
+@media (min-width: 1440px) {
+  .showcase-home.teyvat-home.teyvat-release .feature-wide .layout {
+    grid-template-columns: minmax(0, 0.64fr) minmax(0, 1.56fr);
+  }
+}

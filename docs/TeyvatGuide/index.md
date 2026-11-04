@@ -1,7 +1,7 @@
 ---
 layout: false
-title: Teyvat Guide
-description: Teyvat Guide 原神桌面工具，支持实时便笺、养成计划、祈愿记录、成就管理与资料图鉴，适用于 Windows 和 macOS。
+title: Teyvat Guide v0.13.0
+description: Teyvat Guide v0.13.0 全新体验：米游社发帖与社区主页、发现与置顶、最近完成成就、游戏安装与祈愿网格，以及敏感标识遮蔽。
 head:
   - - meta
     - name: theme-color
@@ -9,7 +9,7 @@ head:
 ---
 
 <script setup>
-import TeyvatGuideHome from '../../.vitepress/theme/components/TeyvatGuideHome.vue'
+import TeyvatGuideRelease from '../../.vitepress/theme/components/TeyvatGuideRelease.vue'
 </script>
 
-<TeyvatGuideHome />
+<TeyvatGuideRelease />
