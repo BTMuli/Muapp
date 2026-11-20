@@ -15,6 +15,11 @@ const versions: ChangelogVersion[] = [
     match: /^docs\/TeyvatGuide\/changelogs\.md$/,
   },
   {
+    label: "0.13.x",
+    href: "/docs/TeyvatGuide/legacy/CHANGELOG-v0.13.x.html",
+    match: /CHANGELOG-v0\.13\.x\.md$/,
+  },
+  {
     label: "0.12.x",
     href: "/docs/TeyvatGuide/legacy/CHANGELOG-v0.12.x.html",
     match: /CHANGELOG-v0\.12\.x\.md$/,
