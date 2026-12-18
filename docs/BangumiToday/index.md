@@ -1,7 +1,7 @@
 ---
 layout: false
-title: BangumiToday v1.3.0
-description: BangumiToday v1.3.0 全新体验：热门标签与条件搜索、Anime Garden 资源、BMF 工作台、下载传输曲线、连接诊断、播放记录搜索与字幕批量导入。
+title: BangumiToday v1.4.0
+description: BangumiToday v1.4.0 发布：新增 macOS 版、局域网 SMB 共享、进度条悬停预览、跨集音轨记忆和字幕手动匹配。
 head:
   - - meta
     - name: theme-color

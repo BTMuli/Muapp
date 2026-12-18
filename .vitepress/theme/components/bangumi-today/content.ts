@@ -7,6 +7,9 @@ import type {
 export const urls = {
   store: "https://apps.microsoft.com/detail/9phwnbm93jzn?mode=direct",
   releases: "https://github.com/BTMuli/BangumiToday/releases",
+  release: "https://github.com/BTMuli/BangumiToday/releases/tag/v1.4.0",
+  macos:
+    "https://github.com/BTMuli/BangumiToday/releases/download/v1.4.0/BangumiToday_v1.4.0_macos_arm64.dmg",
   changelogs: "/docs/BangumiToday/changelogs.html",
   latest: "/docs/BangumiToday/index.html",
   guide: "/docs/BangumiToday/guide.html",
@@ -181,7 +184,7 @@ const features: ShowcaseFeature[] = [
       "AniBT、Mikan、Comicat 与 Anime Garden 资源浏览",
       "Anime Garden 按类型、字幕组和关键词筛选",
       "自动或手动刷新，按年份、季度与状态筛选",
-      "本地文件与剧集匹配、播放与目录管理",
+      "本地文件分类筛选、剧集匹配与播放",
       "种子下载、Mikan 镜像与个人订阅",
     ],
     images: shots(
@@ -207,7 +210,8 @@ const features: ShowcaseFeature[] = [
       "文件速度、分片进度与 Peer 身份及连接诊断",
       "Tracker 层级节点图、分页与 Peer 联动",
       "搜索并修正条目关联，从下载文件发起播放",
-      "网络诊断、代理、限速与限量做种设置",
+      "网络诊断、代理、限速与分享率上限",
+      "单个任务可暂停或恢复上传，不影响下载",
     ],
     images: shots(
       "downloads",
@@ -222,6 +226,21 @@ const features: ShowcaseFeature[] = [
     ),
   },
   {
+    id: "lan",
+    label: "局域网共享",
+    en: "ONE LIBRARY ACROSS DEVICES",
+    accent: "#93c6df",
+    title: ["同一份片库，", "不同电脑一起用。"],
+    description:
+      "同一局域网内可以在设置中发布或发现 SMB 目录。把可写共享目录设为下载目标，其他设备连接后可查看下载进度，也能直接播放已下载的视频。",
+    bullets: [
+      "共享目录支持只读与读写权限",
+      "Windows 发送端支持一次性授权码，macOS 接收端支持自动挂载",
+      "停止广播、断开本机与关闭共享是独立操作",
+    ],
+    images: [],
+  },
+  {
     id: "playback",
     label: "视频播放",
     en: "PICK UP WHERE YOU LEFT OFF",
@@ -233,7 +252,8 @@ const features: ShowcaseFeature[] = [
     bullets: [
       "独立窗口、全屏与快捷键控制",
       "选集列表、播放记录搜索与进度续播",
-      "音轨切换、字幕目录批量导入与记忆倍速",
+      "进度条悬停预览、跨集音轨记忆与记忆倍速",
+      "字幕文件或目录拖入、批量导入与手动匹配",
       "章节跳转、画面截取与可选自动标记看过",
     ],
     images: shots(
@@ -253,12 +273,12 @@ const features: ShowcaseFeature[] = [
     accent: "#bda6ed",
     title: ["熟悉的画面，", "再看清一点。"],
     description:
-      "按自己的设备和观看需求选择超分方式。Anime4K 提供轻量、标准与高质量档位；AI 超分使用 AnimeJaNai 模型，需 NVIDIA 显卡与 TensorRT，并提供安装、配置与性能参考。针对倍速播放与运行性能进行优化，结合显卡、片源与播放倍速推荐档位，在画质和流畅度之间找到合适的平衡。",
+      "Anime4K 在 Windows 和 macOS 上提供轻量、标准与高质量档位。AI 超分使用 AnimeJaNai 模型：Windows 使用 NVIDIA 显卡与 TensorRT，macOS 通过 Core ML 提供实验性支持。",
     bullets: [
       "Anime4K 轻量、标准与高质量档位",
       "AI 流畅与 AI 高质量模式",
-      "TensorRT 安装、配置与显卡性能参考",
-      "倍速优化与性能优化，按片源和倍速推荐档位",
+      "Windows 支持 2K / 4K 超分视频导出，保留原始画面比例",
+      "macOS AI 超分首批支持 720p / 1080p BT.709 SDR，固定放大 2 倍",
     ],
     images: shots(
       "playback-upscale",
@@ -358,7 +378,7 @@ export const bangumiTodayContent: ShowcaseContent = {
       { label: "更新日志", href: urls.changelogs },
       { label: "QQ 交流群", href: urls.qqGroup, external: true },
     ],
-    download: { label: "下载应用", href: urls.store, external: true },
+    download: { label: "下载应用", href: urls.releases, external: true },
   },
   intro: {
     id: "intro",
@@ -368,7 +388,7 @@ export const bangumiTodayContent: ShowcaseContent = {
     title: ["今天，", "也有好故事。"],
     description: [
       "放送日历与榜单、收藏进度、订阅下载与视频播放。",
-      "让每一集的期待，在桌面上继续。",
+      "支持 Windows 和搭载 Apple 芯片的 Mac（macOS 15.0 或更高版本）。",
     ],
     actions: [
       {
@@ -393,7 +413,7 @@ export const bangumiTodayContent: ShowcaseContent = {
     bullets: [
       "放送日历、双榜单与 Bangumi 收藏进度",
       "Mikan、Comicat、AniBT RSS 与 Anime Garden 资源",
-      "内置下载、视频播放与可选超分",
+      "内置下载、局域网共享、视频播放与可选超分",
     ],
     boardLabel: "追番工具箱",
     boardNavigationLabel: "功能分类",
@@ -407,7 +427,7 @@ export const bangumiTodayContent: ShowcaseContent = {
     eyebrow: "BANGUMITODAY · 开始使用",
     title: ["下一集的期待，", "从今天开始。"],
     description:
-      "下载 BangumiToday，登录 Bangumi 并同步收藏，为番剧关联订阅与本地目录，整理属于自己的追番日常。",
+      "Windows 可从微软商店或 GitHub 下载；macOS 请从 GitHub 下载 arm64 DMG，暂未进行 Developer ID 签名与 Apple 公证。",
     actions: [
       {
         label: "微软商店下载",
