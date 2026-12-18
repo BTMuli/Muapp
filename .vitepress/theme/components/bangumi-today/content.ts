@@ -2,6 +2,7 @@ import type {
   FeatureBoardPage,
   ShowcaseContent,
   ShowcaseFeature,
+  ShowcaseImage,
 } from "../teyvat-guide/types";
 
 export const urls = {
@@ -17,6 +18,61 @@ export const urls = {
   project: "https://github.com/BTMuli/BangumiToday",
   qqGroup: "https://qm.qq.com/q/ZEh5guBP66",
 };
+
+function macosShot(name: string, label: string, extension = "jpg") {
+  return {
+    src: `/bangumi-today/screenshots/macos-${name}-v1-4-0.${extension}`,
+    label: `macOS ${label}`,
+  };
+}
+
+export const macosScreenshots = {
+  calendar: macosShot("calendar", "放送日历"),
+  popular: macosShot("calendar-popular", "近期热度榜"),
+  ranking: macosShot("calendar-ranking", "综合排名榜"),
+  search: macosShot("search", "关键词搜索与条目卡片"),
+  characters: macosShot("details-characters", "角色与声优"),
+  episodes: macosShot("episodes", "正片与特别篇"),
+  animeGarden: macosShot("rss-animegarden", "Anime Garden 资源筛选"),
+  downloadLimits: macosShot("download-limits", "下载限速与做种分享率上限"),
+  settings: macosShot("settings", "主题与后台运行设置"),
+  upscale: macosShot("playback-upscale", "超分档位与播放信息浮窗"),
+  lanReceiver: macosShot(
+    "lan-receiver",
+    "局域网接收端设置（设备信息已遮挡）",
+    "png",
+  ),
+};
+
+export const lanShots = [
+  macosShot("lan-bmf", "在 BMF 工作台选择 SMB 目录"),
+  macosShot("lan-download", "添加下载任务时选择 SMB 目录"),
+  macosShot("lan-details", "从条目详情选择 SMB 目录"),
+  {
+    src: "/bangumi-today/screenshots/windows-lan-sender.png",
+    label: "Windows 局域网发送端设置（共享信息已遮挡）",
+  },
+  macosScreenshots.lanReceiver,
+];
+
+export const playbackShots = [
+  {
+    src: "/bangumi-today/screenshots/playback-seek.png",
+    label: "进度条悬停帧预览与本次播放状态",
+  },
+  {
+    src: "/bangumi-today/screenshots/macos-playback-subtitles-v1-4-0.jpg",
+    label: "字幕轨道与外部字幕导入",
+  },
+  {
+    src: "/bangumi-today/screenshots/macos-subtitle-match-v1-4-0.jpg",
+    label: "手动匹配字幕",
+  },
+  {
+    src: "/bangumi-today/screenshots/macos-playlist-v1-4-0.jpg",
+    label: "网格选集",
+  },
+];
 
 const screenshotLabels = {
   calendar: "每日放送与番剧卡片",
@@ -74,11 +130,17 @@ const screenshotLabels = {
   "settings-bangumi": "Bangumi 镜像与账号授权",
 } as const;
 
-export function shots(...names: (keyof typeof screenshotLabels)[]) {
-  return names.map((name) => ({
-    src: `/bangumi-today/screenshots/${name}.webp`,
-    label: screenshotLabels[name],
-  }));
+export function shots(
+  ...images: (keyof typeof screenshotLabels | ShowcaseImage)[]
+) {
+  return images.map((image) =>
+    typeof image === "string"
+      ? {
+          src: `/bangumi-today/screenshots/${image}.webp`,
+          label: screenshotLabels[image],
+        }
+      : image,
+  );
 }
 
 const features: ShowcaseFeature[] = [
@@ -98,7 +160,9 @@ const features: ShowcaseFeature[] = [
       "选择整部番剧或字幕组订阅，展开预览资源",
     ],
     images: shots(
-      "calendar",
+      macosScreenshots.calendar,
+      macosScreenshots.popular,
+      macosScreenshots.ranking,
       "calendar-popular",
       "calendar-ranking",
       "calendar-rss-anibt",
@@ -121,7 +185,12 @@ const features: ShowcaseFeature[] = [
       "NSFW 筛选与结果数量提示",
       "评分、收藏热度与开播信息一览",
     ],
-    images: shots("search", "search-tag", "search-filters"),
+    images: shots(
+      macosScreenshots.search,
+      "search",
+      "search-tag",
+      "search-filters",
+    ),
   },
   {
     id: "details",
@@ -138,6 +207,7 @@ const features: ShowcaseFeature[] = [
       "关联条目与吐槽浏览",
     ],
     images: shots(
+      macosScreenshots.characters,
       "details-subscriptions",
       "details-summary",
       "details-info",
@@ -167,6 +237,7 @@ const features: ShowcaseFeature[] = [
       "collection",
       "collection-sync",
       "collection-status",
+      macosScreenshots.episodes,
       "episodes",
       "episode-details",
     ),
@@ -190,6 +261,7 @@ const features: ShowcaseFeature[] = [
     images: shots(
       "workspace",
       "workspace-files",
+      macosScreenshots.animeGarden,
       "rss-animegarden",
       "rss-anibt",
       "rss-mikan",
@@ -215,6 +287,7 @@ const features: ShowcaseFeature[] = [
     ],
     images: shots(
       "downloads",
+      macosScreenshots.downloadLimits,
       "downloads-tasks",
       "downloads-info",
       "downloads-pieces",
@@ -238,7 +311,7 @@ const features: ShowcaseFeature[] = [
       "Windows 发送端支持一次性授权码，macOS 接收端支持自动挂载",
       "停止广播、断开本机与关闭共享是独立操作",
     ],
-    images: [],
+    images: lanShots,
   },
   {
     id: "playback",
@@ -257,6 +330,7 @@ const features: ShowcaseFeature[] = [
       "章节跳转、画面截取与可选自动标记看过",
     ],
     images: shots(
+      ...playbackShots,
       "playback",
       "playback-info",
       "playback-shortcuts",
@@ -281,6 +355,7 @@ const features: ShowcaseFeature[] = [
       "macOS AI 超分首批支持 720p / 1080p BT.709 SDR，固定放大 2 倍",
     ],
     images: shots(
+      macosScreenshots.upscale,
       "playback-upscale",
       "upscale-recommendation",
       "upscale-setup",
@@ -303,6 +378,7 @@ const features: ShowcaseFeature[] = [
       "应用与下载引擎代理分别配置",
     ],
     images: shots(
+      macosScreenshots.settings,
       "settings",
       "settings-theme",
       "settings-cache",

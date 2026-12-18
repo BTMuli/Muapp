@@ -1,5 +1,10 @@
 import type { ShowcaseContent } from "../teyvat-guide/types";
-import { shots, urls } from "./content";
+import {
+  lanShots,
+  macosScreenshots,
+  playbackShots,
+  urls,
+} from "./content";
 
 const version = "v1.4.0";
 const date = "2026.12.18";
@@ -97,10 +102,10 @@ export const bangumiTodayRelease: ShowcaseContent = {
       bullets: [
         "仅支持 Apple 芯片与 macOS 15.0 或更高版本",
         "DMG 暂未进行 Developer ID 签名与 Apple 公证",
-        "下载引擎可跟随系统代理或手动设置 HTTP 代理",
-        "支持 Anime4K，以及实验性的 Core ML AI 超分",
+        "Anime4K 提供轻量、标准和高质量三档，按 Tab 可查看超分状态",
+        "实验性 AnimeJaNai 通过 Core ML 将 720p 或 1080p 的 BT.709 SDR 视频放大至 2 倍",
       ],
-      images: [],
+      images: [macosScreenshots.calendar, macosScreenshots.upscale],
     },
     {
       id: "lan",
@@ -109,13 +114,13 @@ export const bangumiTodayRelease: ShowcaseContent = {
       accent: "#93c6df",
       title: ["一台下载，", "另一台接着看。"],
       description:
-        "在设置里发布或查找同一局域网内的 SMB 共享。按需要开放只读或读写权限，也能将可写共享目录设为 BMF 或下载任务的目标。",
+        "在设置里发布或查找同一局域网内的 SMB 共享。在 BMF 工作台、添加下载任务或查看条目详情时，都可以直接选择远程目录。",
       bullets: [
         "Windows 发送端支持一次性授权码，macOS 接收端支持自动挂载",
+        "只读目录可播放已有视频，可写目录还能保存下载文件",
         "连接共享目录的设备可查看文件下载进度",
-        "停止广播不影响已有连接，也可单独断开本机或关闭共享",
       ],
-      images: [],
+      images: lanShots,
     },
     {
       id: "playback",
@@ -131,22 +136,7 @@ export const bangumiTodayRelease: ShowcaseContent = {
         "选集列表分开展示正篇与特别篇",
         "支持字幕按目录导入和手动关联",
       ],
-      images: [],
-    },
-    {
-      id: "upscale",
-      label: "视频超分",
-      en: "A CLOSER LOOK",
-      accent: "#f0b59f",
-      layout: "reverse",
-      title: ["画面更清楚，", "也顾得上流畅。"],
-      description:
-        "AI 超分按播放负载调整处理帧率。Windows 支持保持原始画面比例导出 2K 或 4K；macOS 的实验性 AnimeJaNai 通过 Core ML 运行。",
-      bullets: [
-        "Anime4K 提供轻量、标准和高质量档位",
-        "macOS AI 超分首批支持 720p / 1080p BT.709 SDR，固定放大 2 倍",
-      ],
-      images: shots("playback-upscale"),
+      images: playbackShots,
     },
   ],
   outro: {
