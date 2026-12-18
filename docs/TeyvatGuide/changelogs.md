@@ -2,12 +2,12 @@
 Author: 目棃
 Description: TeyvatGuide更新日志
 Date: 2023-09-15
-Update: 2026-11-25
+Update: 2026-12-18
 ---
 
 > 本文档 [`Frontmatter`](https://github.com/BTMuli/MuCli#Frontmatter) 由 [MuCli](https://github.com/BTMuli/Mucli) 自动生成于 `2023-09-15 18:39:03`
 >
-> 更新于 `2026-11-25 12:43:38`
+> 更新于 `2026-12-18 10:29:40`
 
 # CHANGELOG
 
@@ -23,6 +23,10 @@ Update: 2026-11-25
 
 [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/BTMuli/TeyvatGuide?include_prereleases&style=for-the-badge)](https://github.com/BTMuli/TeyvatGuide/releases/latest)
 
+## [0.14.3](https://github.com/BTMuli/TeyvatGuide/releases/v0.14.3) (2026-12-8)
+
+- 🐛 修复商店版本导入异常
+- 🧑‍💻 Windows 版本 Sentry 上报时携带商店标记以精准判断来源
 
 ## [0.14.2](https://github.com/BTMuli/TeyvatGuide/releases/v0.14.2) (2026-12-17)
 
