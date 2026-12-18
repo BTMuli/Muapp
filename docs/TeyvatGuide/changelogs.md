@@ -23,7 +23,7 @@ Update: 2026-12-18
 
 [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/BTMuli/TeyvatGuide?include_prereleases&style=for-the-badge)](https://github.com/BTMuli/TeyvatGuide/releases/latest)
 
-## [0.14.3](https://github.com/BTMuli/TeyvatGuide/releases/v0.14.3) (2026-12-8)
+## [0.14.3](https://github.com/BTMuli/TeyvatGuide/releases/v0.14.3) (2026-12-18)
 
 - 🐛 修复商店版本导入异常
 - 🧑‍💻 Windows 版本 Sentry 上报时携带商店标记以精准判断来源
